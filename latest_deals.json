@@ -1,8 +1,47 @@
 {
-  "updated_at": "2026-12-07 13:26",
-  "target_date": "2026-12-07",
-  "target_date_label": "2026年12月07日",
+  "updated_at": "2026-12-08 17:33",
+  "target_date": "2026-12-08",
+  "target_date_label": "2026年12月08日",
   "buy_today": [
+    {
+      "ingredient": "北海道産 ・じゃが芋",
+      "raw_name": "北海道産 ・じゃが芋",
+      "category": "その他",
+      "price": 38,
+      "unit": "1コ",
+      "store": "ヨークベニマル",
+      "store_id": "york_benimaru",
+      "is_today_only": true,
+      "note": "本日限り！",
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
+    },
+    {
+      "ingredient": "玉ねぎ",
+      "raw_name": "北海道産 ・玉ねぎ",
+      "category": "野菜",
+      "price": 38,
+      "unit": "1コ",
+      "store": "ヨークベニマル",
+      "store_id": "york_benimaru",
+      "is_today_only": true,
+      "note": "本日限り！",
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
+    },
+    {
+      "ingredient": "ニンジン",
+      "raw_name": "千葉県産 人参",
+      "category": "野菜",
+      "price": 38,
+      "unit": "1本",
+      "store": "ヨークベニマル",
+      "store_id": "york_benimaru",
+      "is_today_only": true,
+      "note": "本日限り！",
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
+    },
     {
       "ingredient": "かぼちゃ",
       "raw_name": "国産 かぼちゃ",
@@ -121,32 +160,6 @@
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
-      "ingredient": "まいたけ",
-      "raw_name": "まいたけ",
-      "category": "きのこ類",
-      "price": 78,
-      "unit": "1パック",
-      "store": "とりせん",
-      "store_id": "torisen",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "とりせん 小山土塔店",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-    },
-    {
-      "ingredient": "青森県産ほか しじみ",
-      "raw_name": "青森県産ほか しじみ",
-      "category": "その他",
-      "price": 78,
-      "unit": "100g当たり",
-      "store": "とりせん",
-      "store_id": "torisen",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "とりせん 小山土塔店",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-    },
-    {
       "ingredient": "東洋水産 ホットヌードル NEO 各種",
       "raw_name": "東洋水産 ホットヌードル NEO 各種",
       "category": "その他",
@@ -186,17 +199,17 @@
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
-      "ingredient": "鶏もも肉",
-      "raw_name": "国産 鶏もも肉",
-      "category": "精肉（鶏肉）",
-      "price": 98,
-      "unit": "100g当たり",
-      "store": "とりせん",
-      "store_id": "torisen",
+      "ingredient": "太鼓判 国産小麦のうどん",
+      "raw_name": "太鼓判 国産小麦のうどん",
+      "category": "その他",
+      "price": 99,
+      "unit": "3食パック",
+      "store": "ベイシア",
+      "store_id": "beisia",
       "is_today_only": true,
       "note": "本日限り！",
-      "store_name": "とりせん 小山土塔店",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
+      "store_name": "ベイシア Foods Park 結城店",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
     },
     {
       "ingredient": "豚ロース生姜焼用切り落とし味付M",
@@ -225,6 +238,19 @@
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
+      "ingredient": "シマダヤ 太鼓判 国産小麦のうどん",
+      "raw_name": "シマダヤ 太鼓判 国産小麦のうどん",
+      "category": "その他",
+      "price": 99,
+      "unit": "3食入",
+      "store": "ベイシア",
+      "store_id": "beisia",
+      "is_today_only": true,
+      "note": "本日限り！",
+      "store_name": "ベイシア Foods Park 結城店",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
+    },
+    {
       "ingredient": "プルコギ味付M",
       "raw_name": "プルコギ味付M",
       "category": "その他",
@@ -238,69 +264,30 @@
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
-      "ingredient": "茨城県産他 ピーマン",
-      "raw_name": "茨城県産他 ピーマン",
+      "ingredient": "シマダヤ 太鼓判 国産小麦のうどん 200g×3",
+      "raw_name": "シマダヤ 太鼓判 国産小麦のうどん 200g×3",
       "category": "その他",
-      "price": 128,
-      "unit": "1袋",
-      "store": "とりせん",
-      "store_id": "torisen",
+      "price": 99,
+      "unit": "1パック",
+      "store": "ベイシア",
+      "store_id": "beisia",
       "is_today_only": true,
       "note": "本日限り！",
-      "store_name": "とりせん 小山土塔店",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
+      "store_name": "ベイシア Foods Park 結城店",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
     },
     {
-      "ingredient": "ピーマン",
-      "raw_name": "ピーマン",
-      "category": "その他",
-      "price": 128,
-      "unit": "1袋",
-      "store": "とりせん",
-      "store_id": "torisen",
+      "ingredient": "チーズ",
+      "raw_name": "雪印メグミルク 雪印 さけるチーズ プレーン",
+      "category": "日配品・大豆製品",
+      "price": 178,
+      "unit": "1コ(50g)",
+      "store": "ヨークベニマル",
+      "store_id": "york_benimaru",
       "is_today_only": true,
       "note": "本日限り！",
-      "store_name": "とりせん 小山土塔店",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-    },
-    {
-      "ingredient": "茨城県産ほか ピーマン",
-      "raw_name": "茨城県産ほか ピーマン",
-      "category": "その他",
-      "price": 128,
-      "unit": "1袋",
-      "store": "とりせん",
-      "store_id": "torisen",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "とりせん 小山土塔店",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-    },
-    {
-      "ingredient": "国産 豚肉ロースしゃぶしゃぶ用",
-      "raw_name": "国産 豚肉ロースしゃぶしゃぶ用",
-      "category": "その他",
-      "price": 198,
-      "unit": "100gあたり",
-      "store": "とりせん",
-      "store_id": "torisen",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "とりせん 小山土塔店",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-    },
-    {
-      "ingredient": "玉ねぎ",
-      "raw_name": "北海道産 たまねぎ",
-      "category": "野菜",
-      "price": 199,
-      "unit": "1袋",
-      "store": "ジャパンミート",
-      "store_id": "japanmeat",
-      "is_today_only": false,
-      "note": "今週最安値",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
     },
     {
       "ingredient": "ごぼう",
@@ -329,32 +316,6 @@
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
-      "ingredient": "かつお",
-      "raw_name": "太平洋産ほか 刺身用かつおさく",
-      "category": "魚介類",
-      "price": 248,
-      "unit": "100g当たり",
-      "store": "とりせん",
-      "store_id": "torisen",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "とりせん 小山土塔店",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-    },
-    {
-      "ingredient": "ニンジン",
-      "raw_name": "千葉県などの国内産 にんじん",
-      "category": "野菜",
-      "price": 299,
-      "unit": "1kg入・1袋",
-      "store": "ジャパンミート",
-      "store_id": "japanmeat",
-      "is_today_only": false,
-      "note": "今週最安値",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
       "ingredient": "ジャガイモ",
       "raw_name": "北海道産 じゃがいも",
       "category": "野菜",
@@ -368,30 +329,30 @@
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
-      "ingredient": "輸入 種なしぶどう",
-      "raw_name": "輸入 種なしぶどう",
-      "category": "その他",
+      "ingredient": "しらす",
+      "raw_name": "・しらす干し",
+      "category": "魚介類",
       "price": 398,
-      "unit": "1パック",
-      "store": "とりせん",
-      "store_id": "torisen",
+      "unit": "100g",
+      "store": "ヨークベニマル",
+      "store_id": "york_benimaru",
       "is_today_only": true,
       "note": "本日限り！",
-      "store_name": "とりせん 小山土塔店",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
     },
     {
-      "ingredient": "干物各種",
-      "raw_name": "干物各種",
+      "ingredient": "・刺身用真だこ",
+      "raw_name": "・刺身用真だこ",
       "category": "その他",
-      "price": 399,
-      "unit": "1パック",
-      "store": "ベイシア",
-      "store_id": "beisia",
+      "price": 398,
+      "unit": "100g",
+      "store": "ヨークベニマル",
+      "store_id": "york_benimaru",
       "is_today_only": true,
       "note": "本日限り！",
-      "store_name": "ベイシア Foods Park 結城店",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
     },
     {
       "ingredient": "愛媛県などの国内産 きんかん",
@@ -418,19 +379,6 @@
       "note": "今週最安値",
       "store_name": "ジャパンミート生鮮館 小山店",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
-      "ingredient": "干物各種 1パック",
-      "raw_name": "干物各種 1パック",
-      "category": "その他",
-      "price": 399,
-      "unit": "1パック",
-      "store": "ベイシア",
-      "store_id": "beisia",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "ベイシア Foods Park 結城店",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
     },
     {
       "ingredient": "愛媛県などの国内産・国産レモン",
@@ -613,12 +561,55 @@
     "ブロッコリー",
     "レタス",
     "豚バラ（うすぎり）",
+    "鶏もも肉",
     "納豆",
     "即席ラーメン",
     "カップラーメン"
   ],
   "weekly_schedule": {
-    "12/07(月)": [
+    "12/08(火)": [
+      {
+        "store_id": "york_benimaru",
+        "store_name": "ヨークベニマル 小山雨ヶ谷店",
+        "chain": "ヨークベニマル",
+        "product_raw_name": "北海道産 ・じゃが芋",
+        "category": "その他",
+        "ingredient_name": "北海道産 ・じゃが芋",
+        "price": 38,
+        "unit": "1コ",
+        "valid_from": "2026-12-08",
+        "valid_to": "2026-12-08",
+        "note": "",
+        "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
+      },
+      {
+        "store_id": "york_benimaru",
+        "store_name": "ヨークベニマル 小山雨ヶ谷店",
+        "chain": "ヨークベニマル",
+        "product_raw_name": "北海道産 ・玉ねぎ",
+        "category": "野菜",
+        "ingredient_name": "玉ねぎ",
+        "price": 38,
+        "unit": "1コ",
+        "valid_from": "2026-12-08",
+        "valid_to": "2026-12-08",
+        "note": "",
+        "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
+      },
+      {
+        "store_id": "york_benimaru",
+        "store_name": "ヨークベニマル 小山雨ヶ谷店",
+        "chain": "ヨークベニマル",
+        "product_raw_name": "千葉県産 人参",
+        "category": "野菜",
+        "ingredient_name": "ニンジン",
+        "price": 38,
+        "unit": "1本",
+        "valid_from": "2026-12-08",
+        "valid_to": "2026-12-08",
+        "note": "",
+        "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
+      },
       {
         "store_id": "japanmeat",
         "store_name": "ジャパンミート生鮮館 小山店",
@@ -746,34 +737,6 @@
         "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
       },
       {
-        "store_id": "torisen",
-        "store_name": "とりせん 小山土塔店",
-        "chain": "とりせん",
-        "product_raw_name": "まいたけ",
-        "category": "きのこ類",
-        "ingredient_name": "まいたけ",
-        "price": 78,
-        "unit": "1パック",
-        "valid_from": "2026-12-06",
-        "valid_to": "2026-12-07",
-        "note": "",
-        "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-      },
-      {
-        "store_id": "torisen",
-        "store_name": "とりせん 小山土塔店",
-        "chain": "とりせん",
-        "product_raw_name": "青森県産ほか しじみ",
-        "category": "その他",
-        "ingredient_name": "青森県産ほか しじみ",
-        "price": 78,
-        "unit": "100g当たり",
-        "valid_from": "2026-12-06",
-        "valid_to": "2026-12-07",
-        "note": "",
-        "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-      },
-      {
         "store_id": "japanmeat",
         "store_name": "ジャパンミート生鮮館 小山店",
         "chain": "ジャパンミート",
@@ -816,18 +779,18 @@
         "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
       },
       {
-        "store_id": "torisen",
-        "store_name": "とりせん 小山土塔店",
-        "chain": "とりせん",
-        "product_raw_name": "国産 鶏もも肉",
-        "category": "精肉（鶏肉）",
-        "ingredient_name": "鶏もも肉",
-        "price": 98,
-        "unit": "100g当たり",
-        "valid_from": "2026-12-07",
-        "valid_to": "2026-12-07",
-        "note": "",
-        "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
+        "store_id": "beisia",
+        "store_name": "ベイシア Foods Park 結城店",
+        "chain": "ベイシア",
+        "product_raw_name": "太鼓判 国産小麦のうどん",
+        "category": "その他",
+        "ingredient_name": "太鼓判 国産小麦のうどん",
+        "price": 99,
+        "unit": "3食パック",
+        "valid_from": "2026-12-08",
+        "valid_to": "2026-12-08",
+        "note": "シマダヤ",
+        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
       },
       {
         "store_id": "japanmeat",
@@ -858,6 +821,20 @@
         "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
       },
       {
+        "store_id": "beisia",
+        "store_name": "ベイシア Foods Park 結城店",
+        "chain": "ベイシア",
+        "product_raw_name": "シマダヤ 太鼓判 国産小麦のうどん",
+        "category": "その他",
+        "ingredient_name": "シマダヤ 太鼓判 国産小麦のうどん",
+        "price": 99,
+        "unit": "3食入",
+        "valid_from": "2026-12-08",
+        "valid_to": "2026-12-08",
+        "note": "",
+        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
+      },
+      {
         "store_id": "japanmeat",
         "store_name": "ジャパンミート生鮮館 小山店",
         "chain": "ジャパンミート",
@@ -872,74 +849,32 @@
         "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
       },
       {
-        "store_id": "torisen",
-        "store_name": "とりせん 小山土塔店",
-        "chain": "とりせん",
-        "product_raw_name": "茨城県産他 ピーマン",
+        "store_id": "beisia",
+        "store_name": "ベイシア Foods Park 結城店",
+        "chain": "ベイシア",
+        "product_raw_name": "シマダヤ 太鼓判 国産小麦のうどん 200g×3",
         "category": "その他",
-        "ingredient_name": "茨城県産他 ピーマン",
-        "price": 128,
-        "unit": "1袋",
-        "valid_from": "2026-12-07",
-        "valid_to": "2026-12-07",
-        "note": "12/7(月)限り",
-        "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-      },
-      {
-        "store_id": "torisen",
-        "store_name": "とりせん 小山土塔店",
-        "chain": "とりせん",
-        "product_raw_name": "ピーマン",
-        "category": "その他",
-        "ingredient_name": "ピーマン",
-        "price": 128,
-        "unit": "1袋",
-        "valid_from": "2026-12-07",
-        "valid_to": "2026-12-07",
+        "ingredient_name": "シマダヤ 太鼓判 国産小麦のうどん 200g×3",
+        "price": 99,
+        "unit": "1パック",
+        "valid_from": "2026-12-08",
+        "valid_to": "2026-12-08",
         "note": "",
-        "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
+        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
       },
       {
-        "store_id": "torisen",
-        "store_name": "とりせん 小山土塔店",
-        "chain": "とりせん",
-        "product_raw_name": "茨城県産ほか ピーマン",
-        "category": "その他",
-        "ingredient_name": "茨城県産ほか ピーマン",
-        "price": 128,
-        "unit": "1袋",
-        "valid_from": "2026-12-07",
-        "valid_to": "2026-12-07",
+        "store_id": "york_benimaru",
+        "store_name": "ヨークベニマル 小山雨ヶ谷店",
+        "chain": "ヨークベニマル",
+        "product_raw_name": "雪印メグミルク 雪印 さけるチーズ プレーン",
+        "category": "日配品・大豆製品",
+        "ingredient_name": "チーズ",
+        "price": 178,
+        "unit": "1コ(50g)",
+        "valid_from": "2026-12-08",
+        "valid_to": "2026-12-08",
         "note": "",
-        "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-      },
-      {
-        "store_id": "torisen",
-        "store_name": "とりせん 小山土塔店",
-        "chain": "とりせん",
-        "product_raw_name": "国産 豚肉ロースしゃぶしゃぶ用",
-        "category": "その他",
-        "ingredient_name": "国産 豚肉ロースしゃぶしゃぶ用",
-        "price": 198,
-        "unit": "100gあたり",
-        "valid_from": "2026-12-07",
-        "valid_to": "2026-12-07",
-        "note": "12/7(月)限り",
-        "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-      },
-      {
-        "store_id": "japanmeat",
-        "store_name": "ジャパンミート生鮮館 小山店",
-        "chain": "ジャパンミート",
-        "product_raw_name": "北海道産 たまねぎ",
-        "category": "野菜",
-        "ingredient_name": "玉ねぎ",
-        "price": 199,
-        "unit": "1袋",
-        "valid_from": "2026-12-05",
-        "valid_to": "2026-12-11",
-        "note": "",
-        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
+        "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
       },
       {
         "store_id": "japanmeat",
@@ -970,34 +905,6 @@
         "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
       },
       {
-        "store_id": "torisen",
-        "store_name": "とりせん 小山土塔店",
-        "chain": "とりせん",
-        "product_raw_name": "太平洋産ほか 刺身用かつおさく",
-        "category": "魚介類",
-        "ingredient_name": "かつお",
-        "price": 248,
-        "unit": "100g当たり",
-        "valid_from": "2026-12-07",
-        "valid_to": "2026-12-07",
-        "note": "",
-        "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-      },
-      {
-        "store_id": "japanmeat",
-        "store_name": "ジャパンミート生鮮館 小山店",
-        "chain": "ジャパンミート",
-        "product_raw_name": "千葉県などの国内産 にんじん",
-        "category": "野菜",
-        "ingredient_name": "ニンジン",
-        "price": 299,
-        "unit": "1kg入・1袋",
-        "valid_from": "2026-12-05",
-        "valid_to": "2026-12-11",
-        "note": "お徳用！",
-        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-      },
-      {
         "store_id": "japanmeat",
         "store_name": "ジャパンミート生鮮館 小山店",
         "chain": "ジャパンミート",
@@ -1012,32 +919,32 @@
         "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
       },
       {
-        "store_id": "torisen",
-        "store_name": "とりせん 小山土塔店",
-        "chain": "とりせん",
-        "product_raw_name": "輸入 種なしぶどう",
-        "category": "その他",
-        "ingredient_name": "輸入 種なしぶどう",
+        "store_id": "york_benimaru",
+        "store_name": "ヨークベニマル 小山雨ヶ谷店",
+        "chain": "ヨークベニマル",
+        "product_raw_name": "・しらす干し",
+        "category": "魚介類",
+        "ingredient_name": "しらす",
         "price": 398,
-        "unit": "1パック",
-        "valid_from": "2026-12-07",
-        "valid_to": "2026-12-07",
-        "note": "",
-        "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
+        "unit": "100g",
+        "valid_from": "2026-12-08",
+        "valid_to": "2026-12-08",
+        "note": "小魚の日",
+        "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
       },
       {
-        "store_id": "beisia",
-        "store_name": "ベイシア Foods Park 結城店",
-        "chain": "ベイシア",
-        "product_raw_name": "干物各種",
+        "store_id": "york_benimaru",
+        "store_name": "ヨークベニマル 小山雨ヶ谷店",
+        "chain": "ヨークベニマル",
+        "product_raw_name": "・刺身用真だこ",
         "category": "その他",
-        "ingredient_name": "干物各種",
-        "price": 399,
-        "unit": "1パック",
-        "valid_from": "2026-12-07",
-        "valid_to": "2026-12-07",
-        "note": "",
-        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
+        "ingredient_name": "・刺身用真だこ",
+        "price": 398,
+        "unit": "100g",
+        "valid_from": "2026-12-08",
+        "valid_to": "2026-12-08",
+        "note": "小魚の日",
+        "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
       },
       {
         "store_id": "japanmeat",
@@ -1066,20 +973,6 @@
         "valid_to": "2026-12-11",
         "note": "",
         "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-      },
-      {
-        "store_id": "beisia",
-        "store_name": "ベイシア Foods Park 結城店",
-        "chain": "ベイシア",
-        "product_raw_name": "干物各種 1パック",
-        "category": "その他",
-        "ingredient_name": "干物各種 1パック",
-        "price": 399,
-        "unit": "1パック",
-        "valid_from": "2026-12-07",
-        "valid_to": "2026-12-07",
-        "note": "",
-        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
       },
       {
         "store_id": "japanmeat",
@@ -1263,53 +1156,54 @@
         "note": "",
         "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
       }
-    ],
-    "12/08(火)": [
-      {
-        "store_id": "beisia",
-        "store_name": "ベイシア Foods Park 結城店",
-        "chain": "ベイシア",
-        "product_raw_name": "太鼓判 国産小麦のうどん",
-        "category": "その他",
-        "ingredient_name": "太鼓判 国産小麦のうどん",
-        "price": 99,
-        "unit": "3食パック",
-        "valid_from": "2026-12-08",
-        "valid_to": "2026-12-08",
-        "note": "シマダヤ",
-        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
-      },
-      {
-        "store_id": "beisia",
-        "store_name": "ベイシア Foods Park 結城店",
-        "chain": "ベイシア",
-        "product_raw_name": "シマダヤ 太鼓判 国産小麦のうどん",
-        "category": "その他",
-        "ingredient_name": "シマダヤ 太鼓判 国産小麦のうどん",
-        "price": 99,
-        "unit": "3食入",
-        "valid_from": "2026-12-08",
-        "valid_to": "2026-12-08",
-        "note": "",
-        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
-      },
-      {
-        "store_id": "beisia",
-        "store_name": "ベイシア Foods Park 結城店",
-        "chain": "ベイシア",
-        "product_raw_name": "シマダヤ 太鼓判 国産小麦のうどん 200g×3",
-        "category": "その他",
-        "ingredient_name": "シマダヤ 太鼓判 国産小麦のうどん 200g×3",
-        "price": 99,
-        "unit": "1パック",
-        "valid_from": "2026-12-08",
-        "valid_to": "2026-12-08",
-        "note": "",
-        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
-      }
     ]
   },
   "best_buy_schedule": [
+    {
+      "ingredient": "北海道産 ・じゃが芋",
+      "raw_name": "北海道産 ・じゃが芋",
+      "category": "その他",
+      "best_price": 38,
+      "unit": "1コ",
+      "store": "ヨークベニマル",
+      "store_id": "york_benimaru",
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "best_day_label": "本日 12/08 限り！",
+      "is_best_today": true,
+      "advice": "本日が今週の底値！今日中に買いましょう",
+      "sort_date": "2026-12-08",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
+    },
+    {
+      "ingredient": "玉ねぎ",
+      "raw_name": "北海道産 ・玉ねぎ",
+      "category": "野菜",
+      "best_price": 38,
+      "unit": "1コ",
+      "store": "ヨークベニマル",
+      "store_id": "york_benimaru",
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "best_day_label": "本日 12/08 限り！",
+      "is_best_today": true,
+      "advice": "本日が今週の底値！今日中に買いましょう",
+      "sort_date": "2026-12-08",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
+    },
+    {
+      "ingredient": "ニンジン",
+      "raw_name": "千葉県産 人参",
+      "category": "野菜",
+      "best_price": 38,
+      "unit": "1本",
+      "store": "ヨークベニマル",
+      "store_id": "york_benimaru",
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "best_day_label": "本日 12/08 限り！",
+      "is_best_today": true,
+      "advice": "本日が今週の底値！今日中に買いましょう",
+      "sort_date": "2026-12-08",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
+    },
     {
       "ingredient": "かぼちゃ",
       "raw_name": "国産 かぼちゃ",
@@ -1322,7 +1216,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1337,7 +1231,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1352,7 +1246,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1367,7 +1261,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1382,7 +1276,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1397,7 +1291,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1412,7 +1306,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1427,7 +1321,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1442,38 +1336,8 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
-      "ingredient": "まいたけ",
-      "raw_name": "まいたけ",
-      "category": "きのこ類",
-      "best_price": 78,
-      "unit": "1パック",
-      "store": "とりせん",
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "best_day_label": "本日 12/07 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-07",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-    },
-    {
-      "ingredient": "青森県産ほか しじみ",
-      "raw_name": "青森県産ほか しじみ",
-      "category": "その他",
-      "best_price": 78,
-      "unit": "100g当たり",
-      "store": "とりせん",
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "best_day_label": "本日 12/07 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-07",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
     },
     {
       "ingredient": "東洋水産 ホットヌードル NEO 各種",
@@ -1487,7 +1351,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1502,7 +1366,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1517,23 +1381,23 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
-      "ingredient": "鶏もも肉",
-      "raw_name": "国産 鶏もも肉",
-      "category": "精肉（鶏肉）",
-      "best_price": 98,
-      "unit": "100g当たり",
-      "store": "とりせん",
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "best_day_label": "本日 12/07 限り！",
+      "ingredient": "太鼓判 国産小麦のうどん",
+      "raw_name": "太鼓判 国産小麦のうどん",
+      "category": "その他",
+      "best_price": 99,
+      "unit": "3食パック",
+      "store": "ベイシア",
+      "store_id": "beisia",
+      "store_name": "ベイシア Foods Park 結城店",
+      "best_day_label": "本日 12/08 限り！",
       "is_best_today": true,
       "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-07",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
+      "sort_date": "2026-12-08",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
     },
     {
       "ingredient": "豚ロース生姜焼用切り落とし味付M",
@@ -1547,7 +1411,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1562,8 +1426,23 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
+    },
+    {
+      "ingredient": "シマダヤ 太鼓判 国産小麦のうどん",
+      "raw_name": "シマダヤ 太鼓判 国産小麦のうどん",
+      "category": "その他",
+      "best_price": 99,
+      "unit": "3食入",
+      "store": "ベイシア",
+      "store_id": "beisia",
+      "store_name": "ベイシア Foods Park 結城店",
+      "best_day_label": "本日 12/08 限り！",
+      "is_best_today": true,
+      "advice": "本日が今週の底値！今日中に買いましょう",
+      "sort_date": "2026-12-08",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
     },
     {
       "ingredient": "プルコギ味付M",
@@ -1577,83 +1456,38 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
-      "ingredient": "茨城県産他 ピーマン",
-      "raw_name": "茨城県産他 ピーマン",
+      "ingredient": "シマダヤ 太鼓判 国産小麦のうどん 200g×3",
+      "raw_name": "シマダヤ 太鼓判 国産小麦のうどん 200g×3",
       "category": "その他",
-      "best_price": 128,
-      "unit": "1袋",
-      "store": "とりせん",
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "best_day_label": "本日 12/07 限り！",
+      "best_price": 99,
+      "unit": "1パック",
+      "store": "ベイシア",
+      "store_id": "beisia",
+      "store_name": "ベイシア Foods Park 結城店",
+      "best_day_label": "本日 12/08 限り！",
       "is_best_today": true,
       "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-07",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
+      "sort_date": "2026-12-08",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
     },
     {
-      "ingredient": "ピーマン",
-      "raw_name": "ピーマン",
-      "category": "その他",
-      "best_price": 128,
-      "unit": "1袋",
-      "store": "とりせん",
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "best_day_label": "本日 12/07 限り！",
+      "ingredient": "チーズ",
+      "raw_name": "雪印メグミルク 雪印 さけるチーズ プレーン",
+      "category": "日配品・大豆製品",
+      "best_price": 178,
+      "unit": "1コ(50g)",
+      "store": "ヨークベニマル",
+      "store_id": "york_benimaru",
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "best_day_label": "本日 12/08 限り！",
       "is_best_today": true,
       "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-07",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-    },
-    {
-      "ingredient": "茨城県産ほか ピーマン",
-      "raw_name": "茨城県産ほか ピーマン",
-      "category": "その他",
-      "best_price": 128,
-      "unit": "1袋",
-      "store": "とりせん",
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "best_day_label": "本日 12/07 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-07",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-    },
-    {
-      "ingredient": "国産 豚肉ロースしゃぶしゃぶ用",
-      "raw_name": "国産 豚肉ロースしゃぶしゃぶ用",
-      "category": "その他",
-      "best_price": 198,
-      "unit": "100gあたり",
-      "store": "とりせん",
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "best_day_label": "本日 12/07 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-07",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-    },
-    {
-      "ingredient": "玉ねぎ",
-      "raw_name": "北海道産 たまねぎ",
-      "category": "野菜",
-      "best_price": 199,
-      "unit": "1袋",
-      "store": "ジャパンミート",
-      "store_id": "japanmeat",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "best_day_label": "本日〜12/11まで",
-      "is_best_today": true,
-      "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
+      "sort_date": "2026-12-08",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
     },
     {
       "ingredient": "ごぼう",
@@ -1667,7 +1501,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1682,37 +1516,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
-      "ingredient": "かつお",
-      "raw_name": "太平洋産ほか 刺身用かつおさく",
-      "category": "魚介類",
-      "best_price": 248,
-      "unit": "100g当たり",
-      "store": "とりせん",
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "best_day_label": "本日 12/07 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-07",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-    },
-    {
-      "ingredient": "ニンジン",
-      "raw_name": "千葉県などの国内産 にんじん",
-      "category": "野菜",
-      "best_price": 299,
-      "unit": "1kg入・1袋",
-      "store": "ジャパンミート",
-      "store_id": "japanmeat",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "best_day_label": "本日〜12/11まで",
-      "is_best_today": true,
-      "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1727,38 +1531,38 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
-      "ingredient": "輸入 種なしぶどう",
-      "raw_name": "輸入 種なしぶどう",
-      "category": "その他",
+      "ingredient": "しらす",
+      "raw_name": "・しらす干し",
+      "category": "魚介類",
       "best_price": 398,
-      "unit": "1パック",
-      "store": "とりせん",
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "best_day_label": "本日 12/07 限り！",
+      "unit": "100g",
+      "store": "ヨークベニマル",
+      "store_id": "york_benimaru",
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "best_day_label": "本日 12/08 限り！",
       "is_best_today": true,
       "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-07",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
+      "sort_date": "2026-12-08",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
     },
     {
-      "ingredient": "干物各種",
-      "raw_name": "干物各種",
+      "ingredient": "・刺身用真だこ",
+      "raw_name": "・刺身用真だこ",
       "category": "その他",
-      "best_price": 399,
-      "unit": "1パック",
-      "store": "ベイシア",
-      "store_id": "beisia",
-      "store_name": "ベイシア Foods Park 結城店",
-      "best_day_label": "本日 12/07 限り！",
+      "best_price": 398,
+      "unit": "100g",
+      "store": "ヨークベニマル",
+      "store_id": "york_benimaru",
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "best_day_label": "本日 12/08 限り！",
       "is_best_today": true,
       "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-07",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
+      "sort_date": "2026-12-08",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/"
     },
     {
       "ingredient": "愛媛県などの国内産 きんかん",
@@ -1772,7 +1576,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1787,23 +1591,8 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
-      "ingredient": "干物各種 1パック",
-      "raw_name": "干物各種 1パック",
-      "category": "その他",
-      "best_price": 399,
-      "unit": "1パック",
-      "store": "ベイシア",
-      "store_id": "beisia",
-      "store_name": "ベイシア Foods Park 結城店",
-      "best_day_label": "本日 12/07 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-07",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
     },
     {
       "ingredient": "愛媛県などの国内産・国産レモン",
@@ -1817,7 +1606,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1832,7 +1621,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1847,7 +1636,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1862,7 +1651,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1877,7 +1666,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1892,7 +1681,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1907,7 +1696,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1922,7 +1711,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1937,7 +1726,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1952,7 +1741,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1967,7 +1756,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1982,7 +1771,7 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1997,56 +1786,56 @@
       "best_day_label": "本日〜12/11まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-07",
+      "sort_date": "2026-12-08",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
-      "ingredient": "太鼓判 国産小麦のうどん",
-      "raw_name": "太鼓判 国産小麦のうどん",
-      "category": "その他",
-      "best_price": 99,
-      "unit": "3食パック",
-      "store": "ベイシア",
-      "store_id": "beisia",
-      "store_name": "ベイシア Foods Park 結城店",
-      "best_day_label": "12/08(火)から",
-      "is_best_today": false,
-      "advice": "12/08の特売開始まで待機推奨",
-      "sort_date": "2026-12-08",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
-    },
-    {
-      "ingredient": "シマダヤ 太鼓判 国産小麦のうどん",
-      "raw_name": "シマダヤ 太鼓判 国産小麦のうどん",
-      "category": "その他",
-      "best_price": 99,
-      "unit": "3食入",
-      "store": "ベイシア",
-      "store_id": "beisia",
-      "store_name": "ベイシア Foods Park 結城店",
-      "best_day_label": "12/08(火)から",
-      "is_best_today": false,
-      "advice": "12/08の特売開始まで待機推奨",
-      "sort_date": "2026-12-08",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
-    },
-    {
-      "ingredient": "シマダヤ 太鼓判 国産小麦のうどん 200g×3",
-      "raw_name": "シマダヤ 太鼓判 国産小麦のうどん 200g×3",
-      "category": "その他",
-      "best_price": 99,
-      "unit": "1パック",
-      "store": "ベイシア",
-      "store_id": "beisia",
-      "store_name": "ベイシア Foods Park 結城店",
-      "best_day_label": "12/08(火)から",
-      "is_best_today": false,
-      "advice": "12/08の特売開始まで待機推奨",
-      "sort_date": "2026-12-08",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
     }
   ],
   "all_deals": [
+    {
+      "store_id": "york_benimaru",
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "chain": "ヨークベニマル",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/",
+      "product_raw_name": "北海道産 ・じゃが芋",
+      "category": "その他",
+      "ingredient_name": "北海道産 ・じゃが芋",
+      "price": 38,
+      "unit": "1コ",
+      "valid_from": "2026-12-08",
+      "valid_to": "2026-12-08",
+      "date_label": "12/08(火)限り",
+      "note": ""
+    },
+    {
+      "store_id": "york_benimaru",
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "chain": "ヨークベニマル",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/",
+      "product_raw_name": "北海道産 ・玉ねぎ",
+      "category": "野菜",
+      "ingredient_name": "玉ねぎ",
+      "price": 38,
+      "unit": "1コ",
+      "valid_from": "2026-12-08",
+      "valid_to": "2026-12-08",
+      "date_label": "12/08(火)限り",
+      "note": ""
+    },
+    {
+      "store_id": "york_benimaru",
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "chain": "ヨークベニマル",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/",
+      "product_raw_name": "千葉県産 人参",
+      "category": "野菜",
+      "ingredient_name": "ニンジン",
+      "price": 38,
+      "unit": "1本",
+      "valid_from": "2026-12-08",
+      "valid_to": "2026-12-08",
+      "date_label": "12/08(火)限り",
+      "note": ""
+    },
     {
       "store_id": "japanmeat",
       "store_name": "ジャパンミート生鮮館 小山店",
@@ -2453,36 +2242,6 @@
       "note": ""
     },
     {
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "chain": "とりせん",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
-      "product_raw_name": "まいたけ",
-      "category": "きのこ類",
-      "ingredient_name": "まいたけ",
-      "price": 78,
-      "unit": "1パック",
-      "valid_from": "2026-12-06",
-      "valid_to": "2026-12-07",
-      "date_label": "12/06(日)〜12/07(月)",
-      "note": ""
-    },
-    {
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "chain": "とりせん",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
-      "product_raw_name": "青森県産ほか しじみ",
-      "category": "その他",
-      "ingredient_name": "青森県産ほか しじみ",
-      "price": 78,
-      "unit": "100g当たり",
-      "valid_from": "2026-12-06",
-      "valid_to": "2026-12-07",
-      "date_label": "12/06(日)〜12/07(月)",
-      "note": ""
-    },
-    {
       "store_id": "japanmeat",
       "store_name": "ジャパンミート生鮮館 小山店",
       "chain": "ジャパンミート",
@@ -2541,21 +2300,6 @@
       "valid_to": "2026-12-11",
       "date_label": "12/05(土)〜12/11(金)",
       "note": "お一人様組合せ自由2点限り"
-    },
-    {
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "chain": "とりせん",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
-      "product_raw_name": "国産 鶏もも肉",
-      "category": "精肉（鶏肉）",
-      "ingredient_name": "鶏もも肉",
-      "price": 98,
-      "unit": "100g当たり",
-      "valid_from": "2026-12-07",
-      "valid_to": "2026-12-07",
-      "date_label": "12/07(月)限り",
-      "note": ""
     },
     {
       "store_id": "beisia",
@@ -2678,108 +2422,18 @@
       "note": ""
     },
     {
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "chain": "とりせん",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
-      "product_raw_name": "茨城県産他 ピーマン",
-      "category": "その他",
-      "ingredient_name": "茨城県産他 ピーマン",
-      "price": 128,
-      "unit": "1袋",
-      "valid_from": "2026-12-07",
-      "valid_to": "2026-12-07",
-      "date_label": "12/07(月)限り",
-      "note": "12/7(月)限り"
-    },
-    {
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "chain": "とりせん",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
-      "product_raw_name": "ピーマン",
-      "category": "その他",
-      "ingredient_name": "ピーマン",
-      "price": 128,
-      "unit": "1袋",
-      "valid_from": "2026-12-07",
-      "valid_to": "2026-12-07",
-      "date_label": "12/07(月)限り",
-      "note": ""
-    },
-    {
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "chain": "とりせん",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
-      "product_raw_name": "ピーマン",
-      "category": "その他",
-      "ingredient_name": "ピーマン",
-      "price": 128,
-      "unit": "1袋",
-      "valid_from": "2026-12-07",
-      "valid_to": "2026-12-07",
-      "date_label": "12/07(月)限り",
-      "note": ""
-    },
-    {
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "chain": "とりせん",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
-      "product_raw_name": "茨城県産ほか ピーマン",
-      "category": "その他",
-      "ingredient_name": "茨城県産ほか ピーマン",
-      "price": 128,
-      "unit": "1袋",
-      "valid_from": "2026-12-07",
-      "valid_to": "2026-12-07",
-      "date_label": "12/07(月)限り",
-      "note": ""
-    },
-    {
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "chain": "とりせん",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
-      "product_raw_name": "国産 豚肉ロースしゃぶしゃぶ用",
-      "category": "その他",
-      "ingredient_name": "国産 豚肉ロースしゃぶしゃぶ用",
-      "price": 198,
-      "unit": "100gあたり",
-      "valid_from": "2026-12-07",
-      "valid_to": "2026-12-07",
-      "date_label": "12/07(月)限り",
-      "note": "12/7(月)限り"
-    },
-    {
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "chain": "とりせん",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
-      "product_raw_name": "国産 豚肉ロースしゃぶしゃぶ用",
-      "category": "その他",
-      "ingredient_name": "国産 豚肉ロースしゃぶしゃぶ用",
-      "price": 198,
-      "unit": "100g当り",
-      "valid_from": "2026-12-07",
-      "valid_to": "2026-12-07",
-      "date_label": "12/07(月)限り",
-      "note": ""
-    },
-    {
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "chain": "とりせん",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
-      "product_raw_name": "国産 豚肉ロースしゃぶしゃぶ用",
-      "category": "その他",
-      "ingredient_name": "国産 豚肉ロースしゃぶしゃぶ用",
-      "price": 198,
-      "unit": "100g当たり",
-      "valid_from": "2026-12-07",
-      "valid_to": "2026-12-07",
-      "date_label": "12/07(月)限り",
+      "store_id": "york_benimaru",
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "chain": "ヨークベニマル",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/",
+      "product_raw_name": "雪印メグミルク 雪印 さけるチーズ プレーン",
+      "category": "日配品・大豆製品",
+      "ingredient_name": "チーズ",
+      "price": 178,
+      "unit": "1コ(50g)",
+      "valid_from": "2026-12-08",
+      "valid_to": "2026-12-08",
+      "date_label": "12/08(火)限り",
       "note": ""
     },
     {
@@ -2903,124 +2557,109 @@
       "note": ""
     },
     {
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "chain": "とりせん",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
-      "product_raw_name": "太平洋産ほか 刺身用かつおさく",
+      "store_id": "japanmeat",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "chain": "ジャパンミート",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
+      "product_raw_name": "千葉県などの国内産 にんじん",
+      "category": "野菜",
+      "ingredient_name": "ニンジン",
+      "price": 299,
+      "unit": "1kg入・1袋",
+      "valid_from": "2026-12-05",
+      "valid_to": "2026-12-11",
+      "date_label": "12/05(土)〜12/11(金)",
+      "note": "お徳用！"
+    },
+    {
+      "store_id": "japanmeat",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "chain": "ジャパンミート",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
+      "product_raw_name": "北海道産 じゃがいも",
+      "category": "野菜",
+      "ingredient_name": "ジャガイモ",
+      "price": 299,
+      "unit": "1kg入・1袋",
+      "valid_from": "2026-12-05",
+      "valid_to": "2026-12-11",
+      "date_label": "12/05(土)〜12/11(金)",
+      "note": ""
+    },
+    {
+      "store_id": "japanmeat",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "chain": "ジャパンミート",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
+      "product_raw_name": "千葉県などの国内産 にんじん",
+      "category": "野菜",
+      "ingredient_name": "ニンジン",
+      "price": 299,
+      "unit": "1kg入・各1袋",
+      "valid_from": "2026-12-05",
+      "valid_to": "2026-12-11",
+      "date_label": "12/05(土)〜12/11(金)",
+      "note": "お徳用！"
+    },
+    {
+      "store_id": "japanmeat",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "chain": "ジャパンミート",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
+      "product_raw_name": "北海道産 じゃがいも",
+      "category": "野菜",
+      "ingredient_name": "ジャガイモ",
+      "price": 299,
+      "unit": "1kg入・各1袋",
+      "valid_from": "2026-12-05",
+      "valid_to": "2026-12-11",
+      "date_label": "12/05(土)〜12/11(金)",
+      "note": "お徳用！"
+    },
+    {
+      "store_id": "japanmeat",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "chain": "ジャパンミート",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
+      "product_raw_name": "北海道産 じゃがいも",
+      "category": "野菜",
+      "ingredient_name": "ジャガイモ",
+      "price": 299,
+      "unit": "1kg入・1袋",
+      "valid_from": "2026-12-05",
+      "valid_to": "2026-12-11",
+      "date_label": "12/05(土)〜12/11(金)",
+      "note": ""
+    },
+    {
+      "store_id": "york_benimaru",
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "chain": "ヨークベニマル",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/",
+      "product_raw_name": "・しらす干し",
       "category": "魚介類",
-      "ingredient_name": "かつお",
-      "price": 248,
-      "unit": "100g当たり",
-      "valid_from": "2026-12-07",
-      "valid_to": "2026-12-07",
-      "date_label": "12/07(月)限り",
-      "note": ""
-    },
-    {
-      "store_id": "japanmeat",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "chain": "ジャパンミート",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
-      "product_raw_name": "千葉県などの国内産 にんじん",
-      "category": "野菜",
-      "ingredient_name": "ニンジン",
-      "price": 299,
-      "unit": "1kg入・1袋",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-11",
-      "date_label": "12/05(土)〜12/11(金)",
-      "note": "お徳用！"
-    },
-    {
-      "store_id": "japanmeat",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "chain": "ジャパンミート",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
-      "product_raw_name": "北海道産 じゃがいも",
-      "category": "野菜",
-      "ingredient_name": "ジャガイモ",
-      "price": 299,
-      "unit": "1kg入・1袋",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-11",
-      "date_label": "12/05(土)〜12/11(金)",
-      "note": ""
-    },
-    {
-      "store_id": "japanmeat",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "chain": "ジャパンミート",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
-      "product_raw_name": "千葉県などの国内産 にんじん",
-      "category": "野菜",
-      "ingredient_name": "ニンジン",
-      "price": 299,
-      "unit": "1kg入・各1袋",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-11",
-      "date_label": "12/05(土)〜12/11(金)",
-      "note": "お徳用！"
-    },
-    {
-      "store_id": "japanmeat",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "chain": "ジャパンミート",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
-      "product_raw_name": "北海道産 じゃがいも",
-      "category": "野菜",
-      "ingredient_name": "ジャガイモ",
-      "price": 299,
-      "unit": "1kg入・各1袋",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-11",
-      "date_label": "12/05(土)〜12/11(金)",
-      "note": "お徳用！"
-    },
-    {
-      "store_id": "japanmeat",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "chain": "ジャパンミート",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
-      "product_raw_name": "北海道産 じゃがいも",
-      "category": "野菜",
-      "ingredient_name": "ジャガイモ",
-      "price": 299,
-      "unit": "1kg入・1袋",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-11",
-      "date_label": "12/05(土)〜12/11(金)",
-      "note": ""
-    },
-    {
-      "store_id": "torisen",
-      "store_name": "とりせん 小山土塔店",
-      "chain": "とりせん",
-      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
-      "product_raw_name": "輸入 種なしぶどう",
-      "category": "その他",
-      "ingredient_name": "輸入 種なしぶどう",
+      "ingredient_name": "しらす",
       "price": 398,
-      "unit": "1パック",
-      "valid_from": "2026-12-07",
-      "valid_to": "2026-12-07",
-      "date_label": "12/07(月)限り",
-      "note": ""
+      "unit": "100g",
+      "valid_from": "2026-12-08",
+      "valid_to": "2026-12-08",
+      "date_label": "12/08(火)限り",
+      "note": "小魚の日"
     },
     {
-      "store_id": "beisia",
-      "store_name": "ベイシア Foods Park 結城店",
-      "chain": "ベイシア",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/",
-      "product_raw_name": "干物各種",
+      "store_id": "york_benimaru",
+      "store_name": "ヨークベニマル 小山雨ヶ谷店",
+      "chain": "ヨークベニマル",
+      "flyer_url": "https://tokubai.co.jp/ヨークベニマル/9580/",
+      "product_raw_name": "・刺身用真だこ",
       "category": "その他",
-      "ingredient_name": "干物各種",
-      "price": 399,
-      "unit": "1パック",
-      "valid_from": "2026-12-07",
-      "valid_to": "2026-12-07",
-      "date_label": "12/07(月)限り",
-      "note": ""
+      "ingredient_name": "・刺身用真だこ",
+      "price": 398,
+      "unit": "100g",
+      "valid_from": "2026-12-08",
+      "valid_to": "2026-12-08",
+      "date_label": "12/08(火)限り",
+      "note": "小魚の日"
     },
     {
       "store_id": "japanmeat",
@@ -3036,36 +2675,6 @@
       "valid_to": "2026-12-11",
       "date_label": "12/05(土)〜12/11(金)",
       "note": "お徳用！ 2kg入"
-    },
-    {
-      "store_id": "beisia",
-      "store_name": "ベイシア Foods Park 結城店",
-      "chain": "ベイシア",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/",
-      "product_raw_name": "干物各種",
-      "category": "その他",
-      "ingredient_name": "干物各種",
-      "price": 399,
-      "unit": "1パック",
-      "valid_from": "2026-12-07",
-      "valid_to": "2026-12-07",
-      "date_label": "12/07(月)限り",
-      "note": ""
-    },
-    {
-      "store_id": "beisia",
-      "store_name": "ベイシア Foods Park 結城店",
-      "chain": "ベイシア",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/",
-      "product_raw_name": "干物各種",
-      "category": "その他",
-      "ingredient_name": "干物各種",
-      "price": 399,
-      "unit": "1パック",
-      "valid_from": "2026-12-07",
-      "valid_to": "2026-12-07",
-      "date_label": "12/07(月)限り",
-      "note": ""
     },
     {
       "store_id": "japanmeat",
@@ -3111,21 +2720,6 @@
       "valid_to": "2026-12-11",
       "date_label": "12/05(土)〜12/11(金)",
       "note": "お徳用！"
-    },
-    {
-      "store_id": "beisia",
-      "store_name": "ベイシア Foods Park 結城店",
-      "chain": "ベイシア",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/",
-      "product_raw_name": "干物各種 1パック",
-      "category": "その他",
-      "ingredient_name": "干物各種 1パック",
-      "price": 399,
-      "unit": "1パック",
-      "valid_from": "2026-12-07",
-      "valid_to": "2026-12-07",
-      "date_label": "12/07(月)限り",
-      "note": ""
     },
     {
       "store_id": "japanmeat",
@@ -3601,7 +3195,7 @@
       "type": "tokubai",
       "area": "小山市雨ケ谷町",
       "url": "https://tokubai.co.jp/ヨークベニマル/9580/",
-      "flyer_period": "12月07日更新"
+      "flyer_period": "12月08日更新"
     },
     {
       "id": "torisen",
@@ -3611,7 +3205,7 @@
       "area": "小山市土塔",
       "shufoo_id": "269396",
       "url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
-      "flyer_period": "本日更新! (特売: 12/07〜12/07)"
+      "flyer_period": "青果大特価市　12/8号_"
     },
     {
       "id": "tairaya",
@@ -3629,7 +3223,7 @@
       "type": "shufoo",
       "area": "結城市・小山日常圏",
       "url": "https://www.shufoo.net/pntweb/shopDetail/239309/",
-      "flyer_period": "本日更新! (特売: 12/07〜12/08)"
+      "flyer_period": "本日更新! (特売: 12/08〜12/08)"
     },
     {
       "id": "otani",
@@ -3656,7 +3250,7 @@
       "type": "tokubai",
       "area": "小山市城東",
       "url": "https://tokubai.co.jp/%E3%83%A4%E3%82%AA%E3%83%8F%E3%83%B3/259695",
-      "flyer_period": "12月04日更新"
+      "flyer_period": "12月08日更新"
     },
     {
       "id": "joyfoods",
@@ -3710,7 +3304,7 @@
       "type": "shufoo",
       "area": "小山市雨ケ谷町",
       "url": "https://www.shufoo.net/pntweb/shopDetail/879245/",
-      "flyer_period": "12/4号"
+      "flyer_period": "12/8号"
     },
     {
       "id": "sugi",
