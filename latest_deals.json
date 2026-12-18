@@ -1,27 +1,40 @@
 {
-  "updated_at": "2026-12-17 12:31",
-  "target_date": "2026-12-17",
-  "target_date_label": "2026年12月17日",
+  "updated_at": "2026-12-18 11:36",
+  "target_date": "2026-12-18",
+  "target_date_label": "2026年12月18日",
   "buy_today": [
     {
-      "ingredient": "国産若鶏 手羽元LL(国内産)",
-      "raw_name": "国産若鶏 手羽元LL(国内産)",
+      "ingredient": "豚こま切れ肉",
+      "raw_name": "〈国産〉 豚肉こま切れ（ジャンボパック） 100g当り",
+      "category": "精肉（豚肉）",
+      "price": 89,
+      "unit": "100g当り",
+      "store": "ベイシア",
+      "store_id": "beisia",
+      "is_today_only": true,
+      "note": "本日限り！",
+      "store_name": "ベイシア Foods Park 結城店",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
+    },
+    {
+      "ingredient": "〈国産〉豚肉 こま切れ (ジャンボパック) 100g当り",
+      "raw_name": "〈国産〉豚肉 こま切れ (ジャンボパック) 100g当り",
       "category": "その他",
-      "price": 65,
-      "unit": "100g",
-      "store": "ジャパンミート",
-      "store_id": "japanmeat",
+      "price": 89,
+      "unit": "100g当り",
+      "store": "ベイシア",
+      "store_id": "beisia",
       "is_today_only": true,
       "note": "本日限り！",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
+      "store_name": "ベイシア Foods Park 結城店",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
     },
     {
-      "ingredient": "大根",
-      "raw_name": "神奈川・茨城産などの国内産 だいこん(Lサイズ・1本)",
+      "ingredient": "白菜",
+      "raw_name": "茨城産などの国内産 はくさい(大株・1/4カット)",
       "category": "野菜",
       "price": 99,
-      "unit": "1本",
+      "unit": "1/4カット",
       "store": "ジャパンミート",
       "store_id": "japanmeat",
       "is_today_only": true,
@@ -30,21 +43,8 @@
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
-      "ingredient": "ネギ",
-      "raw_name": "埼玉・茨城・千葉産などの国内産 長ねぎ(2本入・1束)",
-      "category": "野菜",
-      "price": 99,
-      "unit": "1束",
-      "store": "ジャパンミート",
-      "store_id": "japanmeat",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
-      "ingredient": "しいたけ",
-      "raw_name": "栃木・茨城産などの国内産 生しいたけ(菌床栽培)(1パック)",
+      "ingredient": "しめじ",
+      "raw_name": "茨城・長野産などの国内産 ぶなしめじ(1パック)",
       "category": "きのこ類",
       "price": 99,
       "unit": "1パック",
@@ -56,11 +56,24 @@
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
-      "ingredient": "かつお",
-      "raw_name": "日本太平洋産他(解凍) かつおたたき切身",
-      "category": "魚介類",
-      "price": 198,
-      "unit": "100g",
+      "ingredient": "群馬・茨城産などの国内産 ピーマン(1袋)",
+      "raw_name": "群馬・茨城産などの国内産 ピーマン(1袋)",
+      "category": "その他",
+      "price": 99,
+      "unit": "1袋",
+      "store": "ジャパンミート",
+      "store_id": "japanmeat",
+      "is_today_only": true,
+      "note": "本日限り！",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
+    },
+    {
+      "ingredient": "アメリカ産(解凍) 子持ち浅羽かれい切身",
+      "raw_name": "アメリカ産(解凍) 子持ち浅羽かれい切身",
+      "category": "その他",
+      "price": 399,
+      "unit": "3切",
       "store": "ジャパンミート",
       "store_id": "japanmeat",
       "is_today_only": true,
@@ -73,9 +86,10 @@
   "no_deal_staples": [
     "卵",
     "キャベツ",
-    "白菜",
+    "大根",
     "ニンジン",
     "玉ねぎ",
+    "ネギ",
     "ほうれんそう",
     "ブロッコリー",
     "レタス",
@@ -86,78 +100,6 @@
     "カップラーメン"
   ],
   "weekly_schedule": {
-    "12/17(木)": [
-      {
-        "store_id": "japanmeat",
-        "store_name": "ジャパンミート生鮮館 小山店",
-        "chain": "ジャパンミート",
-        "product_raw_name": "国産若鶏 手羽元LL(国内産)",
-        "category": "その他",
-        "ingredient_name": "国産若鶏 手羽元LL(国内産)",
-        "price": 65,
-        "unit": "100g",
-        "valid_from": "2026-12-17",
-        "valid_to": "2026-12-17",
-        "note": "",
-        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-      },
-      {
-        "store_id": "japanmeat",
-        "store_name": "ジャパンミート生鮮館 小山店",
-        "chain": "ジャパンミート",
-        "product_raw_name": "神奈川・茨城産などの国内産 だいこん(Lサイズ・1本)",
-        "category": "野菜",
-        "ingredient_name": "大根",
-        "price": 99,
-        "unit": "1本",
-        "valid_from": "2026-12-17",
-        "valid_to": "2026-12-17",
-        "note": "",
-        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-      },
-      {
-        "store_id": "japanmeat",
-        "store_name": "ジャパンミート生鮮館 小山店",
-        "chain": "ジャパンミート",
-        "product_raw_name": "埼玉・茨城・千葉産などの国内産 長ねぎ(2本入・1束)",
-        "category": "野菜",
-        "ingredient_name": "ネギ",
-        "price": 99,
-        "unit": "1束",
-        "valid_from": "2026-12-17",
-        "valid_to": "2026-12-17",
-        "note": "",
-        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-      },
-      {
-        "store_id": "japanmeat",
-        "store_name": "ジャパンミート生鮮館 小山店",
-        "chain": "ジャパンミート",
-        "product_raw_name": "栃木・茨城産などの国内産 生しいたけ(菌床栽培)(1パック)",
-        "category": "きのこ類",
-        "ingredient_name": "しいたけ",
-        "price": 99,
-        "unit": "1パック",
-        "valid_from": "2026-12-17",
-        "valid_to": "2026-12-17",
-        "note": "",
-        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-      },
-      {
-        "store_id": "japanmeat",
-        "store_name": "ジャパンミート生鮮館 小山店",
-        "chain": "ジャパンミート",
-        "product_raw_name": "日本太平洋産他(解凍) かつおたたき切身",
-        "category": "魚介類",
-        "ingredient_name": "かつお",
-        "price": 198,
-        "unit": "100g",
-        "valid_from": "2026-12-17",
-        "valid_to": "2026-12-17",
-        "note": "2点 500円",
-        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-      }
-    ],
     "12/18(金)": [
       {
         "store_id": "beisia",
@@ -166,6 +108,20 @@
         "product_raw_name": "〈国産〉 豚肉こま切れ（ジャンボパック） 100g当り",
         "category": "精肉（豚肉）",
         "ingredient_name": "豚こま切れ肉",
+        "price": 89,
+        "unit": "100g当り",
+        "valid_from": "2026-12-18",
+        "valid_to": "2026-12-18",
+        "note": "",
+        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
+      },
+      {
+        "store_id": "beisia",
+        "store_name": "ベイシア Foods Park 結城店",
+        "chain": "ベイシア",
+        "product_raw_name": "〈国産〉豚肉 こま切れ (ジャンボパック) 100g当り",
+        "category": "その他",
+        "ingredient_name": "〈国産〉豚肉 こま切れ (ジャンボパック) 100g当り",
         "price": 89,
         "unit": "100g当り",
         "valid_from": "2026-12-18",
@@ -323,81 +279,6 @@
   },
   "best_buy_schedule": [
     {
-      "ingredient": "国産若鶏 手羽元LL(国内産)",
-      "raw_name": "国産若鶏 手羽元LL(国内産)",
-      "category": "その他",
-      "best_price": 65,
-      "unit": "100g",
-      "store": "ジャパンミート",
-      "store_id": "japanmeat",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "best_day_label": "本日 12/17 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-17",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
-      "ingredient": "大根",
-      "raw_name": "神奈川・茨城産などの国内産 だいこん(Lサイズ・1本)",
-      "category": "野菜",
-      "best_price": 99,
-      "unit": "1本",
-      "store": "ジャパンミート",
-      "store_id": "japanmeat",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "best_day_label": "本日 12/17 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-17",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
-      "ingredient": "ネギ",
-      "raw_name": "埼玉・茨城・千葉産などの国内産 長ねぎ(2本入・1束)",
-      "category": "野菜",
-      "best_price": 99,
-      "unit": "1束",
-      "store": "ジャパンミート",
-      "store_id": "japanmeat",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "best_day_label": "本日 12/17 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-17",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
-      "ingredient": "しいたけ",
-      "raw_name": "栃木・茨城産などの国内産 生しいたけ(菌床栽培)(1パック)",
-      "category": "きのこ類",
-      "best_price": 99,
-      "unit": "1パック",
-      "store": "ジャパンミート",
-      "store_id": "japanmeat",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "best_day_label": "本日 12/17 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-17",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
-      "ingredient": "かつお",
-      "raw_name": "日本太平洋産他(解凍) かつおたたき切身",
-      "category": "魚介類",
-      "best_price": 198,
-      "unit": "100g",
-      "store": "ジャパンミート",
-      "store_id": "japanmeat",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "best_day_label": "本日 12/17 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-17",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
       "ingredient": "豚こま切れ肉",
       "raw_name": "〈国産〉 豚肉こま切れ（ジャンボパック） 100g当り",
       "category": "精肉（豚肉）",
@@ -406,9 +287,24 @@
       "store": "ベイシア",
       "store_id": "beisia",
       "store_name": "ベイシア Foods Park 結城店",
-      "best_day_label": "12/18(金)から",
-      "is_best_today": false,
-      "advice": "12/18の特売開始まで待機推奨",
+      "best_day_label": "本日 12/18 限り！",
+      "is_best_today": true,
+      "advice": "本日が今週の底値！今日中に買いましょう",
+      "sort_date": "2026-12-18",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
+    },
+    {
+      "ingredient": "〈国産〉豚肉 こま切れ (ジャンボパック) 100g当り",
+      "raw_name": "〈国産〉豚肉 こま切れ (ジャンボパック) 100g当り",
+      "category": "その他",
+      "best_price": 89,
+      "unit": "100g当り",
+      "store": "ベイシア",
+      "store_id": "beisia",
+      "store_name": "ベイシア Foods Park 結城店",
+      "best_day_label": "本日 12/18 限り！",
+      "is_best_today": true,
+      "advice": "本日が今週の底値！今日中に買いましょう",
       "sort_date": "2026-12-18",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
     },
@@ -421,9 +317,9 @@
       "store": "ジャパンミート",
       "store_id": "japanmeat",
       "store_name": "ジャパンミート生鮮館 小山店",
-      "best_day_label": "12/18(金)から",
-      "is_best_today": false,
-      "advice": "12/18の特売開始まで待機推奨",
+      "best_day_label": "本日 12/18 限り！",
+      "is_best_today": true,
+      "advice": "本日が今週の底値！今日中に買いましょう",
       "sort_date": "2026-12-18",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
@@ -436,9 +332,9 @@
       "store": "ジャパンミート",
       "store_id": "japanmeat",
       "store_name": "ジャパンミート生鮮館 小山店",
-      "best_day_label": "12/18(金)から",
-      "is_best_today": false,
-      "advice": "12/18の特売開始まで待機推奨",
+      "best_day_label": "本日 12/18 限り！",
+      "is_best_today": true,
+      "advice": "本日が今週の底値！今日中に買いましょう",
       "sort_date": "2026-12-18",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
@@ -451,9 +347,9 @@
       "store": "ジャパンミート",
       "store_id": "japanmeat",
       "store_name": "ジャパンミート生鮮館 小山店",
-      "best_day_label": "12/18(金)から",
-      "is_best_today": false,
-      "advice": "12/18の特売開始まで待機推奨",
+      "best_day_label": "本日 12/18 限り！",
+      "is_best_today": true,
+      "advice": "本日が今週の底値！今日中に買いましょう",
       "sort_date": "2026-12-18",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
@@ -466,9 +362,9 @@
       "store": "ジャパンミート",
       "store_id": "japanmeat",
       "store_name": "ジャパンミート生鮮館 小山店",
-      "best_day_label": "12/18(金)から",
-      "is_best_today": false,
-      "advice": "12/18の特売開始まで待機推奨",
+      "best_day_label": "本日 12/18 限り！",
+      "is_best_today": true,
+      "advice": "本日が今週の底値！今日中に買いましょう",
       "sort_date": "2026-12-18",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
@@ -595,21 +491,6 @@
   ],
   "all_deals": [
     {
-      "store_id": "japanmeat",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "chain": "ジャパンミート",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
-      "product_raw_name": "国産若鶏 手羽元LL(国内産)",
-      "category": "その他",
-      "ingredient_name": "国産若鶏 手羽元LL(国内産)",
-      "price": 65,
-      "unit": "100g",
-      "valid_from": "2026-12-17",
-      "valid_to": "2026-12-17",
-      "date_label": "12/17(木)限り",
-      "note": ""
-    },
-    {
       "store_id": "beisia",
       "store_name": "ベイシア Foods Park 結城店",
       "chain": "ベイシア",
@@ -640,48 +521,18 @@
       "note": ""
     },
     {
-      "store_id": "japanmeat",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "chain": "ジャパンミート",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
-      "product_raw_name": "神奈川・茨城産などの国内産 だいこん(Lサイズ・1本)",
-      "category": "野菜",
-      "ingredient_name": "大根",
-      "price": 99,
-      "unit": "1本",
-      "valid_from": "2026-12-17",
-      "valid_to": "2026-12-17",
-      "date_label": "12/17(木)限り",
-      "note": ""
-    },
-    {
-      "store_id": "japanmeat",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "chain": "ジャパンミート",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
-      "product_raw_name": "埼玉・茨城・千葉産などの国内産 長ねぎ(2本入・1束)",
-      "category": "野菜",
-      "ingredient_name": "ネギ",
-      "price": 99,
-      "unit": "1束",
-      "valid_from": "2026-12-17",
-      "valid_to": "2026-12-17",
-      "date_label": "12/17(木)限り",
-      "note": ""
-    },
-    {
-      "store_id": "japanmeat",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "chain": "ジャパンミート",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
-      "product_raw_name": "栃木・茨城産などの国内産 生しいたけ(菌床栽培)(1パック)",
-      "category": "きのこ類",
-      "ingredient_name": "しいたけ",
-      "price": 99,
-      "unit": "1パック",
-      "valid_from": "2026-12-17",
-      "valid_to": "2026-12-17",
-      "date_label": "12/17(木)限り",
+      "store_id": "beisia",
+      "store_name": "ベイシア Foods Park 結城店",
+      "chain": "ベイシア",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/",
+      "product_raw_name": "〈国産〉豚肉 こま切れ (ジャンボパック) 100g当り",
+      "category": "その他",
+      "ingredient_name": "〈国産〉豚肉 こま切れ (ジャンボパック) 100g当り",
+      "price": 89,
+      "unit": "100g当り",
+      "valid_from": "2026-12-18",
+      "valid_to": "2026-12-18",
+      "date_label": "12/18(金)限り",
       "note": ""
     },
     {
@@ -760,19 +611,19 @@
       "note": ""
     },
     {
-      "store_id": "japanmeat",
-      "store_name": "ジャパンミート生鮮館 小山店",
-      "chain": "ジャパンミート",
-      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
-      "product_raw_name": "日本太平洋産他(解凍) かつおたたき切身",
-      "category": "魚介類",
-      "ingredient_name": "かつお",
-      "price": 198,
-      "unit": "100g",
-      "valid_from": "2026-12-17",
-      "valid_to": "2026-12-17",
-      "date_label": "12/17(木)限り",
-      "note": "2点 500円"
+      "store_id": "beisia",
+      "store_name": "ベイシア Foods Park 結城店",
+      "chain": "ベイシア",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/",
+      "product_raw_name": "森永乳業 ビヒダスヨーグルト 400g",
+      "category": "日配品・大豆製品",
+      "ingredient_name": "ヨーグルト",
+      "price": 139,
+      "unit": "400g",
+      "valid_from": "2026-12-21",
+      "valid_to": "2026-12-21",
+      "date_label": "12/21(月)限り",
+      "note": ""
     },
     {
       "store_id": "beisia",
@@ -809,6 +660,21 @@
       "store_name": "ベイシア Foods Park 結城店",
       "chain": "ベイシア",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/",
+      "product_raw_name": "原料原産地 チリ 銀鮭切身 (解凍)(ジャンボパック) 100g当り",
+      "category": "魚介類",
+      "ingredient_name": "鮭",
+      "price": 199,
+      "unit": "100g当り",
+      "valid_from": "2026-12-20",
+      "valid_to": "2026-12-20",
+      "date_label": "12/20(日)限り",
+      "note": ""
+    },
+    {
+      "store_id": "beisia",
+      "store_name": "ベイシア Foods Park 結城店",
+      "chain": "ベイシア",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/",
       "product_raw_name": "玉ねぎ大袋",
       "category": "野菜",
       "ingredient_name": "玉ねぎ",
@@ -829,6 +695,21 @@
       "ingredient_name": "ジャガイモ",
       "price": 299,
       "unit": "1袋",
+      "valid_from": "2026-12-19",
+      "valid_to": "2026-12-20",
+      "date_label": "12/19(土)〜12/20(日)",
+      "note": ""
+    },
+    {
+      "store_id": "beisia",
+      "store_name": "ベイシア Foods Park 結城店",
+      "chain": "ベイシア",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/",
+      "product_raw_name": "玉ねぎ大袋、じゃがいも大袋 各1袋",
+      "category": "野菜",
+      "ingredient_name": "ジャガイモ",
+      "price": 299,
+      "unit": "各1袋",
       "valid_from": "2026-12-19",
       "valid_to": "2026-12-20",
       "date_label": "12/19(土)〜12/20(日)",
@@ -923,6 +804,21 @@
       "valid_to": "2026-12-19",
       "date_label": "12/19(土)限り",
       "note": ""
+    },
+    {
+      "store_id": "beisia",
+      "store_name": "ベイシア Foods Park 結城店",
+      "chain": "ベイシア",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/",
+      "product_raw_name": "佐賀などの国内産 みかん大袋 1袋(約2.5kg)",
+      "category": "季節の果物",
+      "ingredient_name": "みかん",
+      "price": 599,
+      "unit": "1袋(約2.5kg)",
+      "valid_from": "2026-12-19",
+      "valid_to": "2026-12-19",
+      "date_label": "12/19(土)限り",
+      "note": ""
     }
   ],
   "stores": [
@@ -933,7 +829,7 @@
       "type": "tokubai",
       "area": "小山市雨ケ谷町",
       "url": "https://tokubai.co.jp/ヨークベニマル/9580/",
-      "flyer_period": "12月17日更新"
+      "flyer_period": "12月18日更新"
     },
     {
       "id": "torisen",
@@ -943,7 +839,7 @@
       "area": "小山市土塔",
       "shufoo_id": "269396",
       "url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
-      "flyer_period": "青果大特価市　12/15号_"
+      "flyer_period": "12/18号_"
     },
     {
       "id": "tairaya",
@@ -961,7 +857,7 @@
       "type": "shufoo",
       "area": "結城市・小山日常圏",
       "url": "https://www.shufoo.net/pntweb/shopDetail/239309/",
-      "flyer_period": "12/16号 もうすぐHAPPY CHRISTMAS (特売: 12/18〜12/21)"
+      "flyer_period": "本日更新! (特売: 12/18〜12/21)"
     },
     {
       "id": "otani",
@@ -988,7 +884,7 @@
       "type": "tokubai",
       "area": "小山市城東",
       "url": "https://tokubai.co.jp/%E3%83%A4%E3%82%AA%E3%83%8F%E3%83%B3/259695",
-      "flyer_period": "12月15日更新"
+      "flyer_period": "12月18日更新"
     },
     {
       "id": "joyfoods",
@@ -1033,7 +929,7 @@
       "type": "shufoo",
       "area": "小山市喜沢",
       "url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
-      "flyer_period": "本日更新! (特売: 12/17〜12/18)"
+      "flyer_period": "本日更新! (特売: 12/18〜12/18)"
     },
     {
       "id": "kawachi",
@@ -1060,7 +956,7 @@
       "type": "shufoo",
       "area": "小山市西城南",
       "url": "https://www.shufoo.net/pntweb/shopDetail/298837/",
-      "flyer_period": "11月おすすめ商品-アベンヌ新商品"
+      "flyer_period": "1216号ピックアップチラシ"
     }
   ]
 }
