@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29 13:56",
-  "target_date": "2026-12-29",
-  "target_date_label": "2026年12月29日",
+  "updated_at": "2026-12-30 12:47",
+  "target_date": "2026-12-30",
+  "target_date_label": "2026年12月30日",
   "buy_today": [
     {
       "ingredient": "鶏もも肉",
@@ -160,19 +160,6 @@
       "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
     },
     {
-      "ingredient": "白菜",
-      "raw_name": "はくさい1/4切",
-      "category": "野菜",
-      "price": 199,
-      "unit": "1/4切",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "マルエツ 小山店",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-    },
-    {
       "ingredient": "ニンジン",
       "raw_name": "〈茨城県産など 国内産〉 金時人参",
       "category": "野菜",
@@ -184,19 +171,6 @@
       "note": "今週最安値",
       "store_name": "ベイシア Foods Park 結城店",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
-    },
-    {
-      "ingredient": "豚肉バラうす切り",
-      "raw_name": "豚肉バラうす切り",
-      "category": "その他",
-      "price": 229,
-      "unit": "100g当たり",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "マルエツ 小山店",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
     },
     {
       "ingredient": "マルちゃん カレーうどん・天ぷらそば (5P)",
@@ -225,19 +199,6 @@
       "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
     },
     {
-      "ingredient": "ネギ",
-      "raw_name": "長ねぎ（束・3本）",
-      "category": "野菜",
-      "price": 299,
-      "unit": "1束(3本)",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "マルエツ 小山店",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-    },
-    {
       "ingredient": "ジャパンミートオリジナル 薄切りロース生ハム",
       "raw_name": "ジャパンミートオリジナル 薄切りロース生ハム",
       "category": "その他",
@@ -249,19 +210,6 @@
       "note": "今週最安値",
       "store_name": "ジャパンミート生鮮館 小山店",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
-      "ingredient": "活ぶり（養殖）切身",
-      "raw_name": "活ぶり（養殖）切身",
-      "category": "その他",
-      "price": 399,
-      "unit": "100g当たり",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "マルエツ 小山店",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
     },
     {
       "ingredient": "お肉屋さんのウインナー",
@@ -329,30 +277,17 @@
       "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
     },
     {
-      "ingredient": "活ぶり（養殖）さく",
-      "raw_name": "活ぶり（養殖）さく",
+      "ingredient": "国産 丹波黒黒豆",
+      "raw_name": "国産 丹波黒黒豆",
       "category": "その他",
-      "price": 499,
-      "unit": "100g当たり",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "マルエツ 小山店",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-    },
-    {
-      "ingredient": "みかん",
-      "raw_name": "みかん",
-      "category": "季節の果物",
-      "price": 580,
-      "unit": "1袋",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "マルエツ 小山店",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
+      "price": 498,
+      "unit": "170g",
+      "store": "ジャパンミート",
+      "store_id": "japanmeat",
+      "is_today_only": false,
+      "note": "今週最安値",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
       "ingredient": "モーリタニア原産等 蒸し真タコ <生食用>",
@@ -433,43 +368,17 @@
       "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
     },
     {
-      "ingredient": "まぐろ",
-      "raw_name": "大ばちまぐろ赤身さく（解凍）",
-      "category": "魚介類",
-      "price": 599,
-      "unit": "100g当たり",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "マルエツ 小山店",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-    },
-    {
-      "ingredient": "蒸しだこ（真だこ）",
-      "raw_name": "蒸しだこ（真だこ）",
+      "ingredient": "赤酢だこ・白酢だこ",
+      "raw_name": "赤酢だこ・白酢だこ",
       "category": "その他",
-      "price": 649,
-      "unit": "100g当たり",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "マルエツ 小山店",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-    },
-    {
-      "ingredient": "煮だこ",
-      "raw_name": "煮だこ",
-      "category": "その他",
-      "price": 680,
-      "unit": "100g当たり",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "マルエツ 小山店",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
+      "price": 598,
+      "unit": "100g",
+      "store": "ジャパンミート",
+      "store_id": "japanmeat",
+      "is_today_only": false,
+      "note": "今週最安値",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
       "ingredient": "寒ぶり",
@@ -483,19 +392,6 @@
       "note": "今週最安値",
       "store_name": "ジャパンミート生鮮館 小山店",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
-      "ingredient": "たけのこ水煮",
-      "raw_name": "たけのこ水煮",
-      "category": "その他",
-      "price": 699,
-      "unit": "1パック",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "マルエツ 小山店",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
     },
     {
       "ingredient": "真鯛",
@@ -563,6 +459,19 @@
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
+      "ingredient": "黒毛和牛",
+      "raw_name": "黒毛和牛",
+      "category": "その他",
+      "price": 780,
+      "unit": "100gあたり",
+      "store": "とりせん",
+      "store_id": "torisen",
+      "is_today_only": false,
+      "note": "今週最安値",
+      "store_name": "とりせん 小山土塔店",
+      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
+    },
+    {
       "ingredient": "国産 豚ロース肉 超うす切りスライス 350g",
       "raw_name": "国産 豚ロース肉 超うす切りスライス 350g",
       "category": "その他",
@@ -628,6 +537,19 @@
       "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
     },
     {
+      "ingredient": "つきじ入船 伊達巻 [中]",
+      "raw_name": "つきじ入船 伊達巻 [中]",
+      "category": "その他",
+      "price": 880,
+      "unit": "350g",
+      "store": "ジャパンミート",
+      "store_id": "japanmeat",
+      "is_today_only": false,
+      "note": "今週最安値",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
+    },
+    {
       "ingredient": "いくら",
       "raw_name": "いくら",
       "category": "その他",
@@ -639,19 +561,6 @@
       "note": "今週最安値",
       "store_name": "ジャパンミート生鮮館 小山店",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
-      "ingredient": "国産 優夢牛肩ロース（うす切り・焼肉用）",
-      "raw_name": "国産 優夢牛肩ロース（うす切り・焼肉用）",
-      "category": "その他",
-      "price": 899,
-      "unit": "100g当たり",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "マルエツ 小山店",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
     },
     {
       "ingredient": "チーズ",
@@ -693,19 +602,6 @@
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
-      "ingredient": "徳島・佐賀ほか いちご",
-      "raw_name": "徳島・佐賀ほか いちご",
-      "category": "その他",
-      "price": 980,
-      "unit": "1パック",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "マルエツ 小山店",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-    },
-    {
       "ingredient": "三元豚・イベリコ豚 ミックス切り落とし",
       "raw_name": "三元豚・イベリコ豚 ミックス切り落とし",
       "category": "その他",
@@ -730,19 +626,6 @@
       "note": "今週最安値",
       "store_name": "たいらや 粟宮店",
       "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
-    },
-    {
-      "ingredient": "焼肉食べ比べセット 4種5点盛り 330g",
-      "raw_name": "焼肉食べ比べセット 4種5点盛り 330g",
-      "category": "その他",
-      "price": 1280,
-      "unit": "1パック",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "マルエツ 小山店",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
     },
     {
       "ingredient": "デンマーク産等 いくら醤油漬 <解凍> 80g",
@@ -836,19 +719,6 @@
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
     },
     {
-      "ingredient": "ボイルずわいがに（ハーフポーション）",
-      "raw_name": "ボイルずわいがに（ハーフポーション）",
-      "category": "その他",
-      "price": 3980,
-      "unit": "1パック(550g入)",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "is_today_only": true,
-      "note": "本日限り！",
-      "store_name": "マルエツ 小山店",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-    },
-    {
       "ingredient": "国産 黒毛和牛ロースまたは肩ロース <うす切り> 350g",
       "raw_name": "国産 黒毛和牛ロースまたは肩ロース <うす切り> 350g",
       "category": "その他",
@@ -918,8 +788,10 @@
   "no_deal_staples": [
     "卵",
     "キャベツ",
+    "白菜",
     "大根",
     "玉ねぎ",
+    "ネギ",
     "ほうれんそう",
     "ブロッコリー",
     "レタス",
@@ -928,7 +800,7 @@
     "即席ラーメン"
   ],
   "weekly_schedule": {
-    "12/29(火)": [
+    "12/30(水)": [
       {
         "store_id": "japanmeat",
         "store_name": "ジャパンミート生鮮館 小山店",
@@ -1098,20 +970,6 @@
         "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
       },
       {
-        "store_id": "maruetsu",
-        "store_name": "マルエツ 小山店",
-        "chain": "マルエツ",
-        "product_raw_name": "はくさい1/4切",
-        "category": "野菜",
-        "ingredient_name": "白菜",
-        "price": 199,
-        "unit": "1/4切",
-        "valid_from": "2026-12-28",
-        "valid_to": "2026-12-29",
-        "note": "",
-        "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-      },
-      {
         "store_id": "beisia",
         "store_name": "ベイシア Foods Park 結城店",
         "chain": "ベイシア",
@@ -1124,20 +982,6 @@
         "valid_to": "2026-12-31",
         "note": "",
         "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
-      },
-      {
-        "store_id": "maruetsu",
-        "store_name": "マルエツ 小山店",
-        "chain": "マルエツ",
-        "product_raw_name": "豚肉バラうす切り",
-        "category": "その他",
-        "ingredient_name": "豚肉バラうす切り",
-        "price": 229,
-        "unit": "100g当たり",
-        "valid_from": "2026-12-28",
-        "valid_to": "2026-12-29",
-        "note": "",
-        "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
       },
       {
         "store_id": "torisen",
@@ -1168,20 +1012,6 @@
         "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
       },
       {
-        "store_id": "maruetsu",
-        "store_name": "マルエツ 小山店",
-        "chain": "マルエツ",
-        "product_raw_name": "長ねぎ（束・3本）",
-        "category": "野菜",
-        "ingredient_name": "ネギ",
-        "price": 299,
-        "unit": "1束(3本)",
-        "valid_from": "2026-12-28",
-        "valid_to": "2026-12-29",
-        "note": "",
-        "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-      },
-      {
         "store_id": "japanmeat",
         "store_name": "ジャパンミート生鮮館 小山店",
         "chain": "ジャパンミート",
@@ -1194,20 +1024,6 @@
         "valid_to": "2026-12-31",
         "note": "",
         "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-      },
-      {
-        "store_id": "maruetsu",
-        "store_name": "マルエツ 小山店",
-        "chain": "マルエツ",
-        "product_raw_name": "活ぶり（養殖）切身",
-        "category": "その他",
-        "ingredient_name": "活ぶり（養殖）切身",
-        "price": 399,
-        "unit": "100g当たり",
-        "valid_from": "2026-12-28",
-        "valid_to": "2026-12-29",
-        "note": "",
-        "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
       },
       {
         "store_id": "japanmeat",
@@ -1280,32 +1096,18 @@
         "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
       },
       {
-        "store_id": "maruetsu",
-        "store_name": "マルエツ 小山店",
-        "chain": "マルエツ",
-        "product_raw_name": "活ぶり（養殖）さく",
+        "store_id": "japanmeat",
+        "store_name": "ジャパンミート生鮮館 小山店",
+        "chain": "ジャパンミート",
+        "product_raw_name": "国産 丹波黒黒豆",
         "category": "その他",
-        "ingredient_name": "活ぶり（養殖）さく",
-        "price": 499,
-        "unit": "100g当たり",
-        "valid_from": "2026-12-28",
-        "valid_to": "2026-12-29",
-        "note": "",
-        "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-      },
-      {
-        "store_id": "maruetsu",
-        "store_name": "マルエツ 小山店",
-        "chain": "マルエツ",
-        "product_raw_name": "みかん",
-        "category": "季節の果物",
-        "ingredient_name": "みかん",
-        "price": 580,
-        "unit": "1袋",
-        "valid_from": "2026-12-28",
-        "valid_to": "2026-12-29",
-        "note": "",
-        "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
+        "ingredient_name": "国産 丹波黒黒豆",
+        "price": 498,
+        "unit": "170g",
+        "valid_from": "2026-12-30",
+        "valid_to": "2026-12-31",
+        "note": "菊池食品",
+        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
       },
       {
         "store_id": "tairaya",
@@ -1392,46 +1194,18 @@
         "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
       },
       {
-        "store_id": "maruetsu",
-        "store_name": "マルエツ 小山店",
-        "chain": "マルエツ",
-        "product_raw_name": "大ばちまぐろ赤身さく（解凍）",
-        "category": "魚介類",
-        "ingredient_name": "まぐろ",
-        "price": 599,
-        "unit": "100g当たり",
-        "valid_from": "2026-12-28",
-        "valid_to": "2026-12-29",
-        "note": "",
-        "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-      },
-      {
-        "store_id": "maruetsu",
-        "store_name": "マルエツ 小山店",
-        "chain": "マルエツ",
-        "product_raw_name": "蒸しだこ（真だこ）",
+        "store_id": "japanmeat",
+        "store_name": "ジャパンミート生鮮館 小山店",
+        "chain": "ジャパンミート",
+        "product_raw_name": "赤酢だこ・白酢だこ",
         "category": "その他",
-        "ingredient_name": "蒸しだこ（真だこ）",
-        "price": 649,
-        "unit": "100g当たり",
-        "valid_from": "2026-12-28",
-        "valid_to": "2026-12-29",
-        "note": "",
-        "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-      },
-      {
-        "store_id": "maruetsu",
-        "store_name": "マルエツ 小山店",
-        "chain": "マルエツ",
-        "product_raw_name": "煮だこ",
-        "category": "その他",
-        "ingredient_name": "煮だこ",
-        "price": 680,
-        "unit": "100g当たり",
-        "valid_from": "2026-12-28",
-        "valid_to": "2026-12-29",
-        "note": "",
-        "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
+        "ingredient_name": "赤酢だこ・白酢だこ",
+        "price": 598,
+        "unit": "100g",
+        "valid_from": "2026-12-30",
+        "valid_to": "2026-12-31",
+        "note": "モーリタニア産他",
+        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
       },
       {
         "store_id": "japanmeat",
@@ -1446,20 +1220,6 @@
         "valid_to": "2026-12-31",
         "note": "刺身用",
         "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-      },
-      {
-        "store_id": "maruetsu",
-        "store_name": "マルエツ 小山店",
-        "chain": "マルエツ",
-        "product_raw_name": "たけのこ水煮",
-        "category": "その他",
-        "ingredient_name": "たけのこ水煮",
-        "price": 699,
-        "unit": "1パック",
-        "valid_from": "2026-12-28",
-        "valid_to": "2026-12-29",
-        "note": "",
-        "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
       },
       {
         "store_id": "japanmeat",
@@ -1530,6 +1290,20 @@
         "valid_to": "2026-12-31",
         "note": "国産 養殖・しゃぶしゃぶ用",
         "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
+      },
+      {
+        "store_id": "torisen",
+        "store_name": "とりせん 小山土塔店",
+        "chain": "とりせん",
+        "product_raw_name": "黒毛和牛",
+        "category": "その他",
+        "ingredient_name": "黒毛和牛",
+        "price": 780,
+        "unit": "100gあたり",
+        "valid_from": "2026-12-28",
+        "valid_to": "2026-12-31",
+        "note": "",
+        "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
       },
       {
         "store_id": "tairaya",
@@ -1605,6 +1379,20 @@
         "store_id": "japanmeat",
         "store_name": "ジャパンミート生鮮館 小山店",
         "chain": "ジャパンミート",
+        "product_raw_name": "つきじ入船 伊達巻 [中]",
+        "category": "その他",
+        "ingredient_name": "つきじ入船 伊達巻 [中]",
+        "price": 880,
+        "unit": "350g",
+        "valid_from": "2026-12-30",
+        "valid_to": "2026-12-31",
+        "note": "",
+        "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
+      },
+      {
+        "store_id": "japanmeat",
+        "store_name": "ジャパンミート生鮮館 小山店",
+        "chain": "ジャパンミート",
         "product_raw_name": "いくら",
         "category": "その他",
         "ingredient_name": "いくら",
@@ -1614,20 +1402,6 @@
         "valid_to": "2026-12-31",
         "note": "",
         "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-      },
-      {
-        "store_id": "maruetsu",
-        "store_name": "マルエツ 小山店",
-        "chain": "マルエツ",
-        "product_raw_name": "国産 優夢牛肩ロース（うす切り・焼肉用）",
-        "category": "その他",
-        "ingredient_name": "国産 優夢牛肩ロース（うす切り・焼肉用）",
-        "price": 899,
-        "unit": "100g当たり",
-        "valid_from": "2026-12-28",
-        "valid_to": "2026-12-29",
-        "note": "",
-        "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
       },
       {
         "store_id": "japanmeat",
@@ -1672,20 +1446,6 @@
         "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
       },
       {
-        "store_id": "maruetsu",
-        "store_name": "マルエツ 小山店",
-        "chain": "マルエツ",
-        "product_raw_name": "徳島・佐賀ほか いちご",
-        "category": "その他",
-        "ingredient_name": "徳島・佐賀ほか いちご",
-        "price": 980,
-        "unit": "1パック",
-        "valid_from": "2026-12-28",
-        "valid_to": "2026-12-29",
-        "note": "",
-        "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-      },
-      {
         "store_id": "japanmeat",
         "store_name": "ジャパンミート生鮮館 小山店",
         "chain": "ジャパンミート",
@@ -1712,20 +1472,6 @@
         "valid_to": "2026-12-31",
         "note": "売切れ御免！",
         "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
-      },
-      {
-        "store_id": "maruetsu",
-        "store_name": "マルエツ 小山店",
-        "chain": "マルエツ",
-        "product_raw_name": "焼肉食べ比べセット 4種5点盛り 330g",
-        "category": "その他",
-        "ingredient_name": "焼肉食べ比べセット 4種5点盛り 330g",
-        "price": 1280,
-        "unit": "1パック",
-        "valid_from": "2026-12-28",
-        "valid_to": "2026-12-29",
-        "note": "",
-        "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
       },
       {
         "store_id": "tairaya",
@@ -1826,20 +1572,6 @@
         "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
       },
       {
-        "store_id": "maruetsu",
-        "store_name": "マルエツ 小山店",
-        "chain": "マルエツ",
-        "product_raw_name": "ボイルずわいがに（ハーフポーション）",
-        "category": "その他",
-        "ingredient_name": "ボイルずわいがに（ハーフポーション）",
-        "price": 3980,
-        "unit": "1パック(550g入)",
-        "valid_from": "2026-12-28",
-        "valid_to": "2026-12-29",
-        "note": "",
-        "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-      },
-      {
         "store_id": "tairaya",
         "store_name": "たいらや 粟宮店",
         "chain": "たいらや",
@@ -1924,7 +1656,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1939,7 +1671,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1954,7 +1686,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1969,7 +1701,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -1984,7 +1716,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
     },
     {
@@ -1999,7 +1731,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2014,7 +1746,7 @@
       "best_day_label": "本日〜01/04まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
     },
     {
@@ -2029,7 +1761,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2044,7 +1776,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2059,7 +1791,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2074,7 +1806,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
     },
     {
@@ -2089,23 +1821,8 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
-    },
-    {
-      "ingredient": "白菜",
-      "raw_name": "はくさい1/4切",
-      "category": "野菜",
-      "best_price": 199,
-      "unit": "1/4切",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "best_day_label": "本日 12/29 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-29",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
     },
     {
       "ingredient": "ニンジン",
@@ -2119,38 +1836,8 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
-    },
-    {
-      "ingredient": "豚肉バラうす切り",
-      "raw_name": "豚肉バラうす切り",
-      "category": "その他",
-      "best_price": 229,
-      "unit": "100g当たり",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "best_day_label": "本日 12/29 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-29",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-    },
-    {
-      "ingredient": "しいたけ",
-      "raw_name": "生しいたけ（国産/菌床栽培）",
-      "category": "きのこ類",
-      "best_price": 239,
-      "unit": "1パック",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "best_day_label": "本日 12/29 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-29",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
     },
     {
       "ingredient": "マルちゃん カレーうどん・天ぷらそば (5P)",
@@ -2164,7 +1851,7 @@
       "best_day_label": "本日〜01/04まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
     },
     {
@@ -2179,23 +1866,23 @@
       "best_day_label": "本日〜01/04まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
     },
     {
       "ingredient": "ネギ",
-      "raw_name": "長ねぎ（束・3本）",
+      "raw_name": "群馬県産他 長ねぎ",
       "category": "野菜",
-      "best_price": 299,
-      "unit": "1束(3本)",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "best_day_label": "本日 12/29 限り！",
+      "best_price": 380,
+      "unit": "1束",
+      "store": "とりせん",
+      "store_id": "torisen",
+      "store_name": "とりせん 小山土塔店",
+      "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-29",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
+      "advice": "現在底値！今日買ってもOKです",
+      "sort_date": "2026-12-30",
+      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
     },
     {
       "ingredient": "ジャパンミートオリジナル 薄切りロース生ハム",
@@ -2209,23 +1896,8 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
-      "ingredient": "活ぶり（養殖）切身",
-      "raw_name": "活ぶり（養殖）切身",
-      "category": "その他",
-      "best_price": 399,
-      "unit": "100g当たり",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "best_day_label": "本日 12/29 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-29",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
     },
     {
       "ingredient": "お肉屋さんのウインナー",
@@ -2239,7 +1911,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2254,7 +1926,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2269,7 +1941,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2284,7 +1956,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
     },
     {
@@ -2299,38 +1971,23 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
     },
     {
-      "ingredient": "活ぶり（養殖）さく",
-      "raw_name": "活ぶり（養殖）さく",
+      "ingredient": "国産 丹波黒黒豆",
+      "raw_name": "国産 丹波黒黒豆",
       "category": "その他",
-      "best_price": 499,
-      "unit": "100g当たり",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "best_day_label": "本日 12/29 限り！",
+      "best_price": 498,
+      "unit": "170g",
+      "store": "ジャパンミート",
+      "store_id": "japanmeat",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-29",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-    },
-    {
-      "ingredient": "みかん",
-      "raw_name": "みかん",
-      "category": "季節の果物",
-      "best_price": 580,
-      "unit": "1袋",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "best_day_label": "本日 12/29 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-29",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
+      "advice": "現在底値！今日買ってもOKです",
+      "sort_date": "2026-12-30",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
       "ingredient": "モーリタニア原産等 蒸し真タコ <生食用>",
@@ -2344,7 +2001,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
     },
     {
@@ -2359,7 +2016,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2374,7 +2031,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2389,7 +2046,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2404,7 +2061,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2419,53 +2076,23 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
     },
     {
-      "ingredient": "まぐろ",
-      "raw_name": "大ばちまぐろ赤身さく（解凍）",
-      "category": "魚介類",
-      "best_price": 599,
-      "unit": "100g当たり",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "best_day_label": "本日 12/29 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-29",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-    },
-    {
-      "ingredient": "蒸しだこ（真だこ）",
-      "raw_name": "蒸しだこ（真だこ）",
+      "ingredient": "赤酢だこ・白酢だこ",
+      "raw_name": "赤酢だこ・白酢だこ",
       "category": "その他",
-      "best_price": 649,
-      "unit": "100g当たり",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "best_day_label": "本日 12/29 限り！",
+      "best_price": 598,
+      "unit": "100g",
+      "store": "ジャパンミート",
+      "store_id": "japanmeat",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-29",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
-    },
-    {
-      "ingredient": "煮だこ",
-      "raw_name": "煮だこ",
-      "category": "その他",
-      "best_price": 680,
-      "unit": "100g当たり",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "best_day_label": "本日 12/29 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-29",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
+      "advice": "現在底値！今日買ってもOKです",
+      "sort_date": "2026-12-30",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
       "ingredient": "寒ぶり",
@@ -2479,23 +2106,8 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
-      "ingredient": "たけのこ水煮",
-      "raw_name": "たけのこ水煮",
-      "category": "その他",
-      "best_price": 699,
-      "unit": "1パック",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "best_day_label": "本日 12/29 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-29",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
     },
     {
       "ingredient": "真鯛",
@@ -2509,7 +2121,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2524,7 +2136,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2539,7 +2151,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2554,7 +2166,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
     },
     {
@@ -2569,8 +2181,38 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
+    },
+    {
+      "ingredient": "黒毛和牛",
+      "raw_name": "黒毛和牛",
+      "category": "その他",
+      "best_price": 780,
+      "unit": "100gあたり",
+      "store": "とりせん",
+      "store_id": "torisen",
+      "store_name": "とりせん 小山土塔店",
+      "best_day_label": "本日〜12/31まで",
+      "is_best_today": true,
+      "advice": "現在底値！今日買ってもOKです",
+      "sort_date": "2026-12-30",
+      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
+    },
+    {
+      "ingredient": "まぐろ",
+      "raw_name": "マルタ・トルコ・モロッコ・地中海産 本まぐろ赤身<養殖・生食用> <解凍又は冷凍>",
+      "category": "魚介類",
+      "best_price": 798,
+      "unit": "100gあたり",
+      "store": "たいらや",
+      "store_id": "tairaya",
+      "store_name": "たいらや 粟宮店",
+      "best_day_label": "本日〜12/31まで",
+      "is_best_today": true,
+      "advice": "現在底値！今日買ってもOKです",
+      "sort_date": "2026-12-30",
+      "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
     },
     {
       "ingredient": "国産 豚ロース肉 超うす切りスライス 350g",
@@ -2584,7 +2226,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
     },
     {
@@ -2599,7 +2241,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
     },
     {
@@ -2614,7 +2256,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2629,7 +2271,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2644,8 +2286,23 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/"
+    },
+    {
+      "ingredient": "つきじ入船 伊達巻 [中]",
+      "raw_name": "つきじ入船 伊達巻 [中]",
+      "category": "その他",
+      "best_price": 880,
+      "unit": "350g",
+      "store": "ジャパンミート",
+      "store_id": "japanmeat",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "best_day_label": "本日〜12/31まで",
+      "is_best_today": true,
+      "advice": "現在底値！今日買ってもOKです",
+      "sort_date": "2026-12-30",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
       "ingredient": "いくら",
@@ -2659,23 +2316,8 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
-      "ingredient": "国産 優夢牛肩ロース（うす切り・焼肉用）",
-      "raw_name": "国産 優夢牛肩ロース（うす切り・焼肉用）",
-      "category": "その他",
-      "best_price": 899,
-      "unit": "100g当たり",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "best_day_label": "本日 12/29 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-29",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
     },
     {
       "ingredient": "チーズ",
@@ -2689,7 +2331,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2704,7 +2346,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2719,23 +2361,8 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
-    },
-    {
-      "ingredient": "徳島・佐賀ほか いちご",
-      "raw_name": "徳島・佐賀ほか いちご",
-      "category": "その他",
-      "best_price": 980,
-      "unit": "1パック",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "best_day_label": "本日 12/29 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-29",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
     },
     {
       "ingredient": "三元豚・イベリコ豚 ミックス切り落とし",
@@ -2749,7 +2376,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2764,23 +2391,8 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
-    },
-    {
-      "ingredient": "焼肉食べ比べセット 4種5点盛り 330g",
-      "raw_name": "焼肉食べ比べセット 4種5点盛り 330g",
-      "category": "その他",
-      "best_price": 1280,
-      "unit": "1パック",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "best_day_label": "本日 12/29 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-29",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
     },
     {
       "ingredient": "デンマーク産等 いくら醤油漬 <解凍> 80g",
@@ -2794,7 +2406,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
     },
     {
@@ -2809,7 +2421,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2824,7 +2436,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
     },
     {
@@ -2839,7 +2451,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
     },
     {
@@ -2854,7 +2466,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2869,7 +2481,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
     },
     {
@@ -2884,23 +2496,8 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
-    },
-    {
-      "ingredient": "ボイルずわいがに（ハーフポーション）",
-      "raw_name": "ボイルずわいがに（ハーフポーション）",
-      "category": "その他",
-      "best_price": 3980,
-      "unit": "1パック(550g入)",
-      "store": "マルエツ",
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "best_day_label": "本日 12/29 限り！",
-      "is_best_today": true,
-      "advice": "本日が今週の底値！今日中に買いましょう",
-      "sort_date": "2026-12-29",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/"
     },
     {
       "ingredient": "国産 黒毛和牛ロースまたは肩ロース <うす切り> 350g",
@@ -2914,7 +2511,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
     },
     {
@@ -2929,7 +2526,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2944,7 +2541,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/239309/"
     },
     {
@@ -2959,7 +2556,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/"
     },
     {
@@ -2974,7 +2571,7 @@
       "best_day_label": "本日〜12/31まで",
       "is_best_today": true,
       "advice": "現在底値！今日買ってもOKです",
-      "sort_date": "2026-12-29",
+      "sort_date": "2026-12-30",
       "flyer_url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/"
     }
   ],
@@ -3059,6 +2656,21 @@
       "store_name": "ジャパンミート生鮮館 小山店",
       "chain": "ジャパンミート",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
+      "product_raw_name": "若鶏モモ肉",
+      "category": "精肉（鶏肉）",
+      "ingredient_name": "鶏もも肉",
+      "price": 79,
+      "unit": "100g",
+      "valid_from": "2026-12-30",
+      "valid_to": "2026-12-31",
+      "date_label": "12/30(水)〜12/31(木)",
+      "note": "ジャパンミートの年末鶏モモ大放出！"
+    },
+    {
+      "store_id": "japanmeat",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "chain": "ジャパンミート",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
       "product_raw_name": "豚小間 LL",
       "category": "精肉（豚肉）",
       "ingredient_name": "豚こま切れ肉",
@@ -3083,6 +2695,21 @@
       "valid_to": "2026-12-31",
       "date_label": "12/27(日)〜12/31(木)",
       "note": ""
+    },
+    {
+      "store_id": "japanmeat",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "chain": "ジャパンミート",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
+      "product_raw_name": "国産 豚小間L",
+      "category": "精肉（豚肉）",
+      "ingredient_name": "豚こま切れ肉",
+      "price": 89,
+      "unit": "100g",
+      "valid_from": "2026-12-30",
+      "valid_to": "2026-12-31",
+      "date_label": "12/30(水)〜12/31(木)",
+      "note": "年末はジャパンミートでまとめ買い！"
     },
     {
       "store_id": "torisen",
@@ -3115,18 +2742,18 @@
       "note": ""
     },
     {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
+      "store_id": "torisen",
+      "store_name": "とりせん 小山土塔店",
+      "chain": "とりせん",
+      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
       "product_raw_name": "れんこん",
       "category": "野菜",
       "ingredient_name": "れんこん",
-      "price": 99,
-      "unit": "100g当たり",
+      "price": 98,
+      "unit": "100gあたり",
       "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
+      "valid_to": "2026-12-31",
+      "date_label": "12/28(月)〜12/31(木)",
       "note": ""
     },
     {
@@ -3142,21 +2769,6 @@
       "valid_from": "2026-12-29",
       "valid_to": "2026-12-31",
       "date_label": "12/29(火)〜12/31(木)",
-      "note": ""
-    },
-    {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "国産 若どりもも肉",
-      "category": "精肉（鶏肉）",
-      "ingredient_name": "鶏もも肉",
-      "price": 119,
-      "unit": "100g当たり",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
       "note": ""
     },
     {
@@ -3340,18 +2952,18 @@
       "note": ""
     },
     {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "はくさい1/4切",
+      "store_id": "torisen",
+      "store_name": "とりせん 小山土塔店",
+      "chain": "とりせん",
+      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
+      "product_raw_name": "ごぼう",
       "category": "野菜",
-      "ingredient_name": "白菜",
-      "price": 199,
-      "unit": "1/4切",
+      "ingredient_name": "ごぼう",
+      "price": 198,
+      "unit": "1袋",
       "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
+      "valid_to": "2026-12-31",
+      "date_label": "12/28(月)〜12/31(木)",
       "note": ""
     },
     {
@@ -3367,66 +2979,6 @@
       "valid_from": "2026-12-29",
       "valid_to": "2026-12-31",
       "date_label": "12/29(火)〜12/31(木)",
-      "note": ""
-    },
-    {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "豚肉バラうす切り",
-      "category": "その他",
-      "ingredient_name": "豚肉バラうす切り",
-      "price": 229,
-      "unit": "100g当たり",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
-      "note": ""
-    },
-    {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "生しいたけ（国産/菌床栽培）",
-      "category": "きのこ類",
-      "ingredient_name": "しいたけ",
-      "price": 239,
-      "unit": "1パック",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
-      "note": ""
-    },
-    {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "にんじん",
-      "category": "野菜",
-      "ingredient_name": "ニンジン",
-      "price": 249,
-      "unit": "1束(3本入)",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
-      "note": ""
-    },
-    {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "和田農園の ごぼう",
-      "category": "野菜",
-      "ingredient_name": "ごぼう",
-      "price": 279,
-      "unit": "1束(2本入)",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
       "note": ""
     },
     {
@@ -3475,21 +3027,6 @@
       "note": "ボーナスポイント+30ポイント"
     },
     {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "長ねぎ（束・3本）",
-      "category": "野菜",
-      "ingredient_name": "ネギ",
-      "price": 299,
-      "unit": "1束(3本)",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
-      "note": ""
-    },
-    {
       "store_id": "torisen",
       "store_name": "とりせん 小山土塔店",
       "chain": "とりせん",
@@ -3517,21 +3054,6 @@
       "valid_from": "2026-12-27",
       "valid_to": "2026-12-31",
       "date_label": "12/27(日)〜12/31(木)",
-      "note": ""
-    },
-    {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "活ぶり（養殖）切身",
-      "category": "その他",
-      "ingredient_name": "活ぶり（養殖）切身",
-      "price": 399,
-      "unit": "100g当たり",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
       "note": ""
     },
     {
@@ -3610,33 +3132,33 @@
       "note": ""
     },
     {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "活ぶり（養殖）さく",
+      "store_id": "japanmeat",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "chain": "ジャパンミート",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
+      "product_raw_name": "国産 丹波黒黒豆",
       "category": "その他",
-      "ingredient_name": "活ぶり（養殖）さく",
-      "price": 499,
-      "unit": "100g当たり",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
-      "note": ""
+      "ingredient_name": "国産 丹波黒黒豆",
+      "price": 498,
+      "unit": "170g",
+      "valid_from": "2026-12-30",
+      "valid_to": "2026-12-31",
+      "date_label": "12/30(水)〜12/31(木)",
+      "note": "菊池食品"
     },
     {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "みかん",
-      "category": "季節の果物",
-      "ingredient_name": "みかん",
-      "price": 580,
+      "store_id": "torisen",
+      "store_name": "とりせん 小山土塔店",
+      "chain": "とりせん",
+      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
+      "product_raw_name": "里芋",
+      "category": "その他",
+      "ingredient_name": "里芋",
+      "price": 498,
       "unit": "1袋",
       "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
+      "valid_to": "2026-12-31",
+      "date_label": "12/28(月)〜12/31(木)",
       "note": ""
     },
     {
@@ -3745,49 +3267,19 @@
       "note": ""
     },
     {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "大ばちまぐろ赤身さく（解凍）",
-      "category": "魚介類",
-      "ingredient_name": "まぐろ",
-      "price": 599,
-      "unit": "100g当たり",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
-      "note": ""
-    },
-    {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "蒸しだこ（真だこ）",
+      "store_id": "japanmeat",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "chain": "ジャパンミート",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
+      "product_raw_name": "赤酢だこ・白酢だこ",
       "category": "その他",
-      "ingredient_name": "蒸しだこ（真だこ）",
-      "price": 649,
-      "unit": "100g当たり",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
-      "note": ""
-    },
-    {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "煮だこ",
-      "category": "その他",
-      "ingredient_name": "煮だこ",
-      "price": 680,
-      "unit": "100g当たり",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
-      "note": ""
+      "ingredient_name": "赤酢だこ・白酢だこ",
+      "price": 598,
+      "unit": "100g",
+      "valid_from": "2026-12-30",
+      "valid_to": "2026-12-31",
+      "date_label": "12/30(水)〜12/31(木)",
+      "note": "モーリタニア産他"
     },
     {
       "store_id": "japanmeat",
@@ -3850,19 +3342,19 @@
       "note": "刺身用"
     },
     {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "たけのこ水煮",
+      "store_id": "japanmeat",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "chain": "ジャパンミート",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
+      "product_raw_name": "寒ぶり",
       "category": "その他",
-      "ingredient_name": "たけのこ水煮",
-      "price": 699,
-      "unit": "1パック",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
-      "note": ""
+      "ingredient_name": "寒ぶり",
+      "price": 698,
+      "unit": "100g",
+      "valid_from": "2026-12-30",
+      "valid_to": "2026-12-31",
+      "date_label": "12/30(水)〜12/31(木)",
+      "note": "刺身用 愛媛県産他"
     },
     {
       "store_id": "japanmeat",
@@ -4000,6 +3492,36 @@
       "note": "刺身用"
     },
     {
+      "store_id": "japanmeat",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "chain": "ジャパンミート",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
+      "product_raw_name": "真鯛",
+      "category": "その他",
+      "ingredient_name": "真鯛",
+      "price": 780,
+      "unit": "100g",
+      "valid_from": "2026-12-30",
+      "valid_to": "2026-12-31",
+      "date_label": "12/30(水)〜12/31(木)",
+      "note": "刺身用 国産"
+    },
+    {
+      "store_id": "torisen",
+      "store_name": "とりせん 小山土塔店",
+      "chain": "とりせん",
+      "flyer_url": "https://www.torisen.co.jp/shop/oyamashi/%e5%b0%8f%e5%b1%b1%e5%9c%9f%e5%a1%94%e5%ba%97/",
+      "product_raw_name": "黒毛和牛",
+      "category": "その他",
+      "ingredient_name": "黒毛和牛",
+      "price": 780,
+      "unit": "100gあたり",
+      "valid_from": "2026-12-28",
+      "valid_to": "2026-12-31",
+      "date_label": "12/28(月)〜12/31(木)",
+      "note": ""
+    },
+    {
       "store_id": "tairaya",
       "store_name": "たいらや 粟宮店",
       "chain": "たいらや",
@@ -4094,6 +3616,21 @@
       "store_name": "ジャパンミート生鮮館 小山店",
       "chain": "ジャパンミート",
       "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
+      "product_raw_name": "つきじ入船 伊達巻 [中]",
+      "category": "その他",
+      "ingredient_name": "つきじ入船 伊達巻 [中]",
+      "price": 880,
+      "unit": "350g",
+      "valid_from": "2026-12-30",
+      "valid_to": "2026-12-31",
+      "date_label": "12/30(水)〜12/31(木)",
+      "note": ""
+    },
+    {
+      "store_id": "japanmeat",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "chain": "ジャパンミート",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
       "product_raw_name": "いくら",
       "category": "その他",
       "ingredient_name": "いくら",
@@ -4117,21 +3654,6 @@
       "valid_from": "2026-12-27",
       "valid_to": "2026-12-31",
       "date_label": "12/27(日)〜12/31(木)",
-      "note": ""
-    },
-    {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "国産 優夢牛肩ロース（うす切り・焼肉用）",
-      "category": "その他",
-      "ingredient_name": "国産 優夢牛肩ロース（うす切り・焼肉用）",
-      "price": 899,
-      "unit": "100g当たり",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
       "note": ""
     },
     {
@@ -4178,36 +3700,6 @@
       "valid_to": "2026-12-31",
       "date_label": "12/28(月)〜12/31(木)",
       "note": "100g当り140円"
-    },
-    {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "徳島・佐賀ほか いちご",
-      "category": "その他",
-      "ingredient_name": "徳島・佐賀ほか いちご",
-      "price": 980,
-      "unit": "1パック",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
-      "note": ""
-    },
-    {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "真穴みかん",
-      "category": "季節の果物",
-      "ingredient_name": "みかん",
-      "price": 980,
-      "unit": "1袋",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
-      "note": ""
     },
     {
       "store_id": "japanmeat",
@@ -4315,51 +3807,6 @@
       "note": ""
     },
     {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "焼肉食べ比べセット 4種5点盛り 330g",
-      "category": "その他",
-      "ingredient_name": "焼肉食べ比べセット 4種5点盛り 330g",
-      "price": 1280,
-      "unit": "1パック",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
-      "note": ""
-    },
-    {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "本まぐろ中とろさく（養殖・解凍）",
-      "category": "魚介類",
-      "ingredient_name": "まぐろ",
-      "price": 1280,
-      "unit": "100g当たり",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
-      "note": ""
-    },
-    {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "愛媛県産・熊本県産ほか みかん（箱）",
-      "category": "季節の果物",
-      "ingredient_name": "みかん",
-      "price": 1280,
-      "unit": "1箱",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
-      "note": ""
-    },
-    {
       "store_id": "japanmeat",
       "store_name": "ジャパンミート生鮮館 小山店",
       "chain": "ジャパンミート",
@@ -4405,19 +3852,34 @@
       "note": ""
     },
     {
+      "store_id": "japanmeat",
+      "store_name": "ジャパンミート生鮮館 小山店",
+      "chain": "ジャパンミート",
+      "flyer_url": "https://www.shufoo.net/pntweb/shopDetail/898425/",
+      "product_raw_name": "本鮪赤身柵",
+      "category": "魚介類",
+      "ingredient_name": "まぐろ",
+      "price": 1280,
+      "unit": "100g",
+      "valid_from": "2026-12-30",
+      "valid_to": "2026-12-31",
+      "date_label": "12/30(水)〜12/31(木)",
+      "note": "筋なしの上赤身！解凍 トルコ、地中海産他"
+    },
+    {
       "store_id": "maruetsu",
       "store_name": "マルエツ 小山店",
       "chain": "マルエツ",
       "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "天然えび（特大・冷凍）",
+      "product_raw_name": "鹿児島県他国内産 生本まぐろ 中とろさく（養殖）",
       "category": "魚介類",
-      "ingredient_name": "えび",
-      "price": 1380,
-      "unit": "10尾入",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
-      "note": ""
+      "ingredient_name": "まぐろ",
+      "price": 1280,
+      "unit": "100g",
+      "valid_from": "2026-12-31",
+      "valid_to": "2026-12-31",
+      "date_label": "12/31(木)限り",
+      "note": "売り切れご免!! まぐろ（さく・造り・切落し）WAON POINT基本の10倍"
     },
     {
       "store_id": "japanmeat",
@@ -4630,21 +4092,6 @@
       "note": "100ポイント"
     },
     {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "ボイルずわいがに（ハーフポーション）",
-      "category": "その他",
-      "ingredient_name": "ボイルずわいがに（ハーフポーション）",
-      "price": 3980,
-      "unit": "1パック(550g入)",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
-      "note": ""
-    },
-    {
       "store_id": "torisen",
       "store_name": "とりせん 小山土塔店",
       "chain": "とりせん",
@@ -4763,21 +4210,6 @@
       "valid_to": "2026-12-31",
       "date_label": "12/29(火)〜12/31(木)",
       "note": ""
-    },
-    {
-      "store_id": "maruetsu",
-      "store_name": "マルエツ 小山店",
-      "chain": "マルエツ",
-      "flyer_url": "https://www.maruetsu.co.jp/store/9219/",
-      "product_raw_name": "ボイルたらばがに（ハーフカット）",
-      "category": "魚介類",
-      "ingredient_name": "たら",
-      "price": 6980,
-      "unit": "1パック(600g入)",
-      "valid_from": "2026-12-28",
-      "valid_to": "2026-12-29",
-      "date_label": "12/28(月)〜12/29(火)",
-      "note": ""
     }
   ],
   "stores": [
@@ -4788,7 +4220,7 @@
       "type": "tokubai",
       "area": "小山市雨ケ谷町",
       "url": "https://tokubai.co.jp/ヨークベニマル/9580/",
-      "flyer_period": "12月29日更新"
+      "flyer_period": "12月30日更新"
     },
     {
       "id": "torisen",
@@ -4807,7 +4239,7 @@
       "type": "official",
       "area": "小山市粟宮",
       "url": "https://www.eco-s.co.jp/store/%e3%81%9f%e3%81%84%e3%82%89%e3%82%84%e7%b2%9f%e5%ae%ae%e5%ba%97/",
-      "flyer_period": "公式Webチラシ掲載中"
+      "flyer_period": "特売期間: 12/29〜12/31"
     },
     {
       "id": "beisia",
@@ -4816,7 +4248,7 @@
       "type": "shufoo",
       "area": "結城市・小山日常圏",
       "url": "https://www.shufoo.net/pntweb/shopDetail/239309/",
-      "flyer_period": "12/29号 歳末大市"
+      "flyer_period": "12/29号 歳末大市 (特売: 12/29〜12/31)"
     },
     {
       "id": "otani",
@@ -4852,7 +4284,7 @@
       "type": "shufoo",
       "area": "小山市西城南",
       "url": "https://www.shufoo.net/pntweb/shopDetail/860898/",
-      "flyer_period": "ジョイフーズ★12/28～12/31★"
+      "flyer_period": "ジョイフーズ★12/30～12/31★"
     },
     {
       "id": "trial",
@@ -4879,7 +4311,7 @@
       "type": "official",
       "area": "小山市城山町",
       "url": "https://www.maruetsu.co.jp/store/9219/",
-      "flyer_period": "特売期間: 12/28〜12/29"
+      "flyer_period": "公式Webチラシ掲載中"
     },
     {
       "id": "japanmeat",
